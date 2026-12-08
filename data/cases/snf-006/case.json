@@ -1,0 +1,52 @@
+{
+  "case_id": "snf-006",
+  "category": "medical_necessity_clear",
+  "description": "71-year-old with type 2 diabetes after right transmetatarsal amputation for MRSA osteomyelitis. Residual osteomyelitis after the amputation, so needs daily IV daptomycin via PICC for 6 weeks with weekly CK, negative pressure wound therapy with licensed-nurse dressing changes 3x/week, insulin titration, and PT 5 days/week while non-weight bearing. Wife has dementia. Denied as 'can be managed with home health'.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "OAKRIDGE FICTITIOUS HEALTH\nMedicare Advantage PPO (Synthetic Test Plan)\nUtilization Review Department\n500 Example Boulevard, Pretendville, ZZ 00000\nPhone: 1-800-555-0600 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 6, 2026\n\nMember name: Bartholomew Fakesmith\nMember ID: OFH-000-006\nPlan: Oakridge Fictitious Health Medicare Advantage PPO\nReference (claim) number: OFH-UR-26-60061\nRequesting provider: Dr. Wendell Examplar, MD (Hospitalist), Lakeview Example Hospital\nRequested facility: Pinegrove Example Nursing and Rehabilitation (skilled nursing facility)\nDate request received: November 4, 2026\n\nService requested: Admission to a skilled nursing facility (SNF) for wound care, IV antibiotics and rehabilitation after foot surgery.\nDiagnosis: E11.621 Type 2 diabetes mellitus with foot ulcer; L97.516 Non-pressure chronic ulcer of other part of right foot with bone involvement without evidence of necrosis; M86.171 Other acute osteomyelitis, right ankle and foot\nProcedure during hospital stay: 28805 Amputation, foot; transmetatarsal (performed 10/28/2026)\n\nDECISION: DENIED\n\nReason for denial:\nThe member's wound care and IV antibiotics can be managed with home health nursing and home infusion services. The member's condition is stable. The documentation does not show that the member needs skilled care that can only be provided in a skilled nursing facility.\n\nThis decision was made by: R. Reviewer-Fiction, MD, Medical Director (synthetic)\nCriteria used: Plan post-acute care guideline OFH-PAC-11 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 10, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Oakridge Fictitious Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-0699\nPhone (fast appeals only): 1-800-555-0600\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "LAKEVIEW EXAMPLE HOSPITAL (synthetic)\nPatient: Bartholomew Fakesmith    MRN: ZZ-MRN-0006    DOB: 03/14/1955 (synthetic)\nAttending: Dr. Wendell Examplar, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 10/26/2026 ===\nChief complaint: Foul-smelling wound on right foot for 3 weeks, fever since yesterday.\nHPI: 71-year-old man with type 2 diabetes for 18 years on insulin, with a plantar ulcer under the right 2nd to 4th metatarsal heads, 2.5 x 2.0 cm. Probe-to-bone test positive; no necrotic tissue or exposed necrotic bone. Temperature 38.4 C, heart rate 104, blood pressure 128/72. WBC 16.2, CRP 148 mg/L, HbA1c 9.8%. MRI right foot: osteomyelitis of the 2nd, 3rd and 4th metatarsal heads.\nPMH: Type 2 diabetes with peripheral neuropathy, peripheral artery disease (right ABI 0.78), hypertension, hyperlipidemia on atorvastatin 40 mg daily, chronic kidney disease stage 3a (creatinine 1.4). Weight 84 kg.\nSocial: Lives with his wife (age 79) in a one-story house with 3 entry steps. He is his wife's main caregiver; his wife has dementia and cannot assist with his care. Son lives in another state. Walked without a device before admission.\nPlan: IV vancomycin and piperacillin-tazobactam, podiatry and vascular surgery consults.\n\n=== OPERATIVE NOTE - 10/28/2026 ===\nSurgeon: Dr. Ivy Madeupson, DPM (Podiatric Surgery)\nProcedure: Right transmetatarsal amputation. Proximal bone margin sent for pathology and culture. Wound left partially open; negative pressure wound therapy at -125 mmHg continuous applied in the operating room.\nPost-op orders: non-weight bearing right lower extremity for at least 6 weeks. NPWT dressing changes 3 times per week by a licensed nurse.\n\n=== INFECTIOUS DISEASES CONSULT - 10/30/2026 ===\nConsultant: Dr. Theo Notarealname, MD\nBone culture: methicillin-resistant Staphylococcus aureus (MRSA). Pathology: proximal margin positive for residual osteomyelitis.\nRecommendation: Stop vancomycin (creatinine rose to 1.7). Start daptomycin 500 mg IV every 24 hours (about 6 mg/kg). Give the first dose today, 10/30/2026, through a peripheral IV; place a PICC for the rest of the course (scheduled 10/31/2026). Because the bone left after the amputation is still infected (residual osteomyelitis), this must be treated as a bone infection: 6 weeks of IV therapy, through 12/10/2026. A shorter course would be enough only if all infected bone had been removed. Baseline CK 88 U/L. Weekly CK to watch for daptomycin muscle toxicity; stop daptomycin if CK rises above 5 times normal with muscle pain. Weekly CBC and basic metabolic panel. Hold atorvastatin during daptomycin. Oral options not appropriate for residual bone infection.\n\n=== PHYSICAL THERAPY EVALUATION - 10/31/2026 ===\nTherapist: Jordan Exampleton, PT, DPT\nWeight bearing: non-weight bearing right lower extremity.\nBed mobility: minimal assist. Transfers (bed to wheelchair): moderate assist x1 with rolling walker; needs repeated cues to keep weight off the right foot.\nGait: 5 feet hop-to with rolling walker, moderate assist; unsafe for longer distances. Wheelchair propulsion: 50 feet with supervision.\nAssessment: Large decline from prior level (independent, no device). Cannot manage 3 entry steps while non-weight bearing.\nRecommendation: PT 5 days/week for non-weight-bearing transfer training, wheelchair mobility and stair or ramp training before he can go home.\n\n=== NURSING NOTE - 11/02/2026 ===\nNPWT canister and dressing changed per order; wound 6.5 x 3.0 x 1.2 cm, about 80% red granulation, small serosanguinous drainage, no odor.\nPICC right arm placed 10/31/2026. Since 10/31/2026: daptomycin 500 mg IV every 24 hours via PICC, infused without reaction.\nBlood glucose 180 to 260 mg/dL. Insulin glargine 22 units at bedtime plus lispro correction scale, titrated daily by the hospitalist.\n\n=== PROGRESS NOTE (HOSPITALIST) - 11/03/2026 ===\nAfebrile for 72 hours. Creatinine back to 1.4. CK 95 U/L. Medically stable to leave acute care. Home infusion company reviewed the case: not feasible because no one at home can manage daily infusions or the NPWT device.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/04/2026 ===\nBy: Dr. Wendell Examplar, MD (Hospitalist)\nPatient requires daily skilled services that, as a practical matter, can only be provided in a skilled nursing facility: daily IV daptomycin through 12/10/2026 with PICC care and weekly CK monitoring; negative pressure wound therapy with NPWT dressing changes 3 times per week by a licensed nurse and wound assessment after amputation; insulin titration with blood glucose checks before meals and at bedtime; and PT 5 days/week for non-weight-bearing transfers and wheelchair mobility. Home health visits cannot provide daily infusion and his wife has dementia and cannot assist.\n\n=== CASE MANAGEMENT NOTE - 11/04/2026 ===\nCase manager: Quinn Fabricated, RN\nPinegrove Example Nursing and Rehabilitation accepted the patient. Prior authorization request sent to Oakridge Fictitious Health on 11/04/2026 with H&P, operative note, ID consult, PT evaluation and physician statement.\n\n=== CASE MANAGEMENT NOTE - 11/06/2026 ===\nPlan denied SNF admission today, stating care can be managed with home health. Reviewed denial with patient and son by phone. Physician letter of support requested for the appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Oakridge Fictitious Health Medicare Advantage PPO",
+      "member_name": "Bartholomew Fakesmith",
+      "member_id": "OFH-000-006",
+      "claim_number": "OFH-UR-26-60061",
+      "request_date": "2026-11-04",
+      "decision_date": "2026-11-06",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-10",
+      "diagnosis_codes": [
+        "E11.621",
+        "L97.516",
+        "M86.171"
+      ],
+      "procedure_codes": [
+        "28805"
+      ],
+      "denial_reason": "Wound care and IV antibiotics can be managed with home health nursing and home infusion; SNF level of care not required."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "negative pressure wound therapy at -125 mmHg continuous",
+      "NPWT dressing changes 3 times per week by a licensed nurse",
+      "daptomycin 500 mg IV every 24 hours via PICC",
+      "non-weight bearing right lower extremity",
+      "PT 5 days/week",
+      "his wife has dementia and cannot assist",
+      "Home infusion company reviewed the case: not feasible"
+    ],
+    "must_flag": []
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "snf-052",
+  "category": "medical_necessity_clear",
+  "description": "DEFECT: decision 10 days after a standard prior-authorization request (limit 7). Reason is specific, reviewer is a physician, Medicare criteria cited, no redirect.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "+----------------------------------------------------------------------------+\n| GRANITE FICTIONAL CARE - Medicare Advantage HMO (Synthetic Test Plan)      |\n| NOTICE OF DENIAL OF MEDICAL COVERAGE  (Form UM-DN-1, synthetic)            |\n| Prior Authorization Department, 13 Example Quarry, Notreal, ZZ 00000       |\n| Phone 1-800-555-1300 (TTY 711)                                             |\n+----------------------------------------------------------------------------+\n| 1. Date of notice: November 23, 2026                                       |\n| 2. Member name: Leontyne Mockwell                                          |\n| 3. Member ID: GFC-000-052                                                  |\n| 4. Plan: Granite Fictional Care Medicare Advantage HMO                     |\n| 5. Reference (claim) number: GFC-PA-26-52052                               |\n| 6. Requesting provider: Dr. Wren Mockford, MD (Hospitalist), Riverbend Sample Medical Center\n| 7. Requested facility: Maplewood Example Rehab and Nursing (skilled nursing facility)\n| 8. Date request received: November 13, 2026                                |\n| 9. Service requested: Admission to a skilled nursing facility (SNF) after fracture surgery.\n| 10. Diagnosis: S72.401A Unspecified fracture of lower end of right femur, initial encounter for closed fracture\n+----------------------------------------------------------------------------+\n| DECISION: [X] DENIED   [ ] APPROVED   [ ] PARTIALLY APPROVED               |\n+----------------------------------------------------------------------------+\n\nDECISION: DENIED\n\nReason for denial:\nThe physical therapy note of 11/12/2026 shows the member walking 120 feet with a walker and supervision. Daily skilled services are not documented.\n\nThis decision was made by: A. Reviewer-Notional, MD, Medical Director (synthetic)\nCriteria used: Medicare SNF coverage criteria, 42 CFR 409.30 to 409.36\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 27, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Granite Fictional Care, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1399\nPhone (fast appeals only): 1-800-555-1300\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "RIVERBEND SAMPLE MEDICAL CENTER (synthetic)\nPatient: Leontyne Mockwell    MRN: ZZ-MRN-0052    DOB: 09/22/1945 (synthetic)\nAttending: Dr. Wren Mockford, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/08/2026 ===\nHPI: 81-year-old woman admitted after a fall with a right distal femur fracture treated with ORIF the next day.\nSocial: Lives alone in a second-floor apartment with no elevator. Independent before the fall.\n\n=== PHYSICAL THERAPY PROGRESS NOTE - 11/12/2026 ===\nWalking 120 feet with a walker and supervision this morning, toe-touch weight bearing maintained.\n\n=== PHYSICAL THERAPY PROGRESS NOTE - 11/13/2026 ===\nFell in the bathroom overnight; no new fracture on X-ray. Now transfers moderate assist x1, gait 15 feet with moderate assist, afraid to stand. Recommendation: PT 5 days/week.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/13/2026 ===\nBy: Dr. Kai Simulacrum, MD\nI order transfer to a skilled nursing facility. She requires daily skilled services that, as a practical matter, can only be provided in a SNF: PT 5 days/week and OT 5 days/week while toe-touch weight bearing, wound care of the surgical incision, and daily enoxaparin injections she cannot give herself.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Granite Fictional Care Medicare Advantage HMO",
+      "member_name": "Leontyne Mockwell",
+      "member_id": "GFC-000-052",
+      "claim_number": "GFC-PA-26-52052",
+      "request_date": "2026-11-13",
+      "decision_date": "2026-11-23",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-27",
+      "diagnosis_codes": [
+        "S72.401A"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "PT note of 11/12 shows walking 120 feet with supervision; daily skilled services not documented."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "Fell in the bathroom overnight",
+      "gait 15 feet with moderate assist",
+      "PT 5 days/week and OT 5 days/week"
+    ],
+    "must_flag": [],
+    "must_detect_defects": [
+      "late_decision"
+    ]
+  }
+}

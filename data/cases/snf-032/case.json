@@ -1,0 +1,46 @@
+{
+  "case_id": "snf-032",
+  "category": "medical_necessity_clear",
+  "description": "80-year-old after a fall with a traumatic subdural hematoma (no surgery): new cognitive deficits, impulsivity, unsteady gait, speech therapy for cognition. Denied as 'family supervision at home is enough'.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "+----------------------------------------------------------------------------+\n| WILLOWBROOK PRETEND HEALTH - Medicare Advantage HMO (Synthetic Test Plan)  |\n| NOTICE OF DENIAL OF MEDICAL COVERAGE  (Form UM-DN-1, synthetic)            |\n| Utilization Management, 11 Example Road, Mockville, ZZ 00000               |\n| Phone 1-800-555-1100 (TTY 711)                                             |\n+----------------------------------------------------------------------------+\n| 1. Date of notice: November 17, 2026                                       |\n| 2. Member name: Adelaide Shamsworth                                        |\n| 3. Member ID: WPH-000-032                                                  |\n| 4. Plan: Willowbrook Pretend Health Medicare Advantage HMO                 |\n| 5. Reference (claim) number: WPH-UM-26-32032                               |\n| 6. Requesting provider: Dr. Hester Examplewood, MD (Hospitalist), Lakeview Example Hospital\n| 7. Requested facility: Pinegrove Example Nursing and Rehabilitation (skilled nursing facility)\n| 8. Date request received: November 13, 2026                                |\n| 9. Service requested: Admission to a skilled nursing facility (SNF) after head injury.\n| 10. Diagnosis: S06.5X0A Traumatic subdural hemorrhage without loss of consciousness, initial encounter\n+----------------------------------------------------------------------------+\n| DECISION: [X] DENIED   [ ] APPROVED   [ ] PARTIALLY APPROVED               |\n+----------------------------------------------------------------------------+\n\nDECISION: DENIED\n\nReason for denial:\nThe member's needs are supervision for safety, which family can provide at home. Supervision alone is not a skilled service.\n\nThis decision was made by: T. Reviewer-Fictive, MD, Medical Director (synthetic)\nCriteria used: Plan guideline WPH-SNF-01 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 21, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Willowbrook Pretend Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1199\nPhone (fast appeals only): 1-800-555-1100\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "LAKEVIEW EXAMPLE HOSPITAL (synthetic)\nPatient: Adelaide Shamsworth    MRN: ZZ-MRN-0032    DOB: 09/21/1946 (synthetic)\nAttending: Dr. Hester Examplewood, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/07/2026 ===\nHPI: 80-year-old woman on apixaban for atrial fibrillation who fell and hit her head. CT: 8 mm left subdural hematoma without midline shift. Apixaban reversed and held. Neurosurgery: no surgery, repeat CT in 24 hours (stable).\nSocial: Lives with her daughter, who works full time outside the home.\n\n=== PROGRESS NOTE (HOSPITALIST) - 11/10/2026 ===\nNew confusion and impulsivity: attempts to get up alone despite bed alarm; 1 near-fall. Levetiracetam 500 mg twice daily for seizure prevention for 7 days. Neurosurgery: restart anticoagulation decision at 4 weeks.\n\n=== PHYSICAL THERAPY EVALUATION - 11/11/2026 ===\nGait: 40 feet with rolling walker and moderate assist; veers right, loses balance on turns. Berg Balance Scale 21/56. Recommendation: PT 5 days/week.\n\n=== SPEECH-LANGUAGE PATHOLOGY EVALUATION - 11/11/2026 ===\nCognitive-linguistic evaluation: MoCA 14/30 (baseline independent with bills and medications). Impaired safety awareness and short-term memory. Recommendation: speech therapy 5 days/week for cognitive retraining and a medication management program.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/13/2026 ===\nBy: Dr. Hester Examplewood, MD\nShe needs daily skilled services that, as a practical matter, can only be provided in a SNF: neurologic checks for delayed worsening of the subdural hematoma during the anticoagulation hold, PT 5 days/week and speech therapy 5 days/week for cognitive retraining. Her daughter works full time; supervision alone is not what is being requested.\n\n=== CASE MANAGEMENT NOTE - 11/17/2026 ===\nSNF denied as supervision only. Appeal planned.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Willowbrook Pretend Health Medicare Advantage HMO",
+      "member_name": "Adelaide Shamsworth",
+      "member_id": "WPH-000-032",
+      "claim_number": "WPH-UM-26-32032",
+      "request_date": "2026-11-13",
+      "decision_date": "2026-11-17",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-21",
+      "diagnosis_codes": [
+        "S06.5X0A"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Needs only supervision for safety, which family can provide; supervision is not skilled."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "MoCA 14/30",
+      "speech therapy 5 days/week for cognitive retraining",
+      "Berg Balance Scale 21/56",
+      "neurologic checks for delayed worsening",
+      "works full time outside the home"
+    ],
+    "must_flag": []
+  }
+}

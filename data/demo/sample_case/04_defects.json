@@ -1,0 +1,167 @@
+{
+ "defects": [
+  {
+   "code": "internal_criteria",
+   "description": "The notice relies on the plan's own criteria, although Medicare's SNF level-of-care criteria are fully established in regulation.",
+   "evidence": [
+    {
+     "quote": "Criteria used: Plan post-acute guideline HSH-PAC-04 (synthetic reference)",
+     "source": "letter:1"
+    }
+   ],
+   "rules": [
+    {
+     "id": "ecfr_42cfr422_101_2026-11-16::42 CFR 422.101(b) part 2",
+     "source": "kb",
+     "citation": "42 CFR 422.101(b)",
+     "title": "Requirements relating to basic benefits",
+     "page_start": 2,
+     "page_end": 2,
+     "text": "[42 CFR 422.101(b)] Requirements relating to basic benefits\nlocal coverage policy or policies based on such factors as cost, access, geographic distribution\nof enrollees, and health status of enrollees, and notify the MA organization of its approval or\ndenial of the selected uniform local coverage policy or policies.\n\n(4) Instead of applying rules in paragraph (b)(3)(ii) of this section, and to the extent it exercises this\noption, an organization offering an MA regional plan in an MA region that covers more than one local\ncoverage policy area must uniformly apply all of the local coverage policy determinations that apply\nin the selected local coverage policy area in that MA region to all parts of that same MA region. The\nselection of the single local coverage policy area's local coverage policy determinations to apply\nthroughout the MA region is at the discretion of the MA regional plan and is not subject to CMS pre-\napproval.\n\n(5) If an MA organization offering an MA local plan elects to exercise the option in paragraph (b)(3) of\nthis section related to a local MA plan, or if an MA organization offering an MA regional plan elects\nto exercise the option in paragraph (b)(4) of this section related to an MA regional plan, then the MA\norganization must make information on the selected local coverage policy readily available, including\nthrough the Internet, to enrollees and health care providers.\n\n(6) MA organizations may create publicly accessible internal coverage criteria that are based on current\nevidence in widely used treatment guidelines or clinical literature when coverage criteria are not fully\nestablished in applicable Medicare statutes, regulations, NCDs or LCDs. Current, widely-used\ntreatment guidelines are those developed by organizations representing clinical medical specialties,\nand refers to guidelines for the treatment of specific diseases or conditions. Acceptable clinical\nliterature includes large, randomized controlled trials or prospective cohort studies with clear results,",
+     "source_file": "ecfr_42cfr422_101_2026-11-16.pdf",
+     "rank": 0
+    },
+    {
+     "id": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604::CMS FAQ memo (Feb. 6, 2024), p. 1 part 1",
+     "source": "kb",
+     "citation": "CMS FAQ memo (Feb. 6, 2024), p. 1",
+     "title": "",
+     "page_start": 1,
+     "page_end": 1,
+     "text": "[CMS FAQ memo (Feb. 6, 2024), p. 1]\nDEPARTMENT OF HEALTH & HUMAN SERVICES\nCenters for Medicare & Medicaid Services\n7500 Security Boulevard, Mail Stop C4-21-26\n\nBaltimore, Maryland 21244-1850\n\n1\n\nDATE: February 6, 2024\n\nTO:\nAll Medicare Advantage Organizations and Medicare-Medicaid Plans\n\nSUBJECT:\nFrequently Asked Questions related to Coverage Criteria and Utilization\nManagement Requirements in CMS Final Rule (CMS-4201-F)\n\nOn April 5, 2023, CMS issued the \u201cMedicare Program; Contract Year 2024 Policy and Technical\nChanges to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program,\nMedicare Cost Plan Program, and Programs of All-Inclusive Care for the Elderly\u201d final rule\nwhich included requirements and clarifications relating to Medicare Advantage (MA) coverage\ncriteria for basic benefits, use of prior authorization, and the annual review of utilization\nmanagement tools. The new regulatory provisions are applicable to coverage beginning January\n1, 2024. Since the issuance of this rule, CMS has received questions about the application of\nthese rules once they are effective. In this memo, we provide clarification about how we expect\nMA plans to comply with these new rules.\n\n1. Question: When are MA organizations able to use internal coverage criteria when\nmaking medical necessity determinations for basic Medicare benefits?\n\nAnswer: For Medicare basic benefits, MA organizations must make medical necessity\ndeterminations in accordance with all medical necessity determination requirements,\noutlined at \u00a7 422.101(c)1; based on the circumstances of each specific individual,\nincluding the patient\u2019s medical history, physician recommendations, and clinical notes;\nand in line with all fully established Traditional Medicare coverage criteria. This includes\nestablished criteria in applicable Medicare statutes, regulations, National Coverage\nDeterminations (NCDs) or Local Coverage Determinations (LCDs). When Medicare",
+     "source_file": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604.pdf",
+     "rank": 0
+    }
+   ]
+  },
+  {
+   "code": "lower_setting_redirect",
+   "description": "The plan points to a lower setting although the treating physician's statement supports skilled nursing facility care.",
+   "evidence": [
+    {
+     "quote": "The member's needs can be met at home with home health services.",
+     "source": "letter:1"
+    },
+    {
+     "quote": "I order transfer to a skilled nursing facility.",
+     "source": "notes:4"
+    }
+   ],
+   "rules": [
+    {
+     "id": "ecfr_42cfr422_101_2026-11-16::42 CFR 422.101(c)",
+     "source": "kb",
+     "citation": "42 CFR 422.101(c)",
+     "title": "Requirements relating to basic benefits",
+     "page_start": 3,
+     "page_end": 3,
+     "text": "[42 CFR 422.101(c)] Requirements relating to basic benefits\n(c) Medical necessity determinations and special coverage provisions\u2014\n\n(1) Medical necessity determinations.\n\n(i) MA organizations must make medical necessity determinations based on all of the following:\n\n(A) Coverage and benefit criteria as specified at paragraphs (b) and (c) of this section and\nmay not deny coverage for basic benefits based on coverage criteria not specified in\nparagraph (b) or (c) of this section.\n\n(B) Whether the provision of items or services is reasonable and necessary under section\n1862(a)(1) of the Act.\n\n(C) The enrollee's medical history (for example, diagnoses, conditions, functional status),\nphysician recommendations, and clinical notes.\n\n(D) Where appropriate, involvement of the organization's medical director as required at \u00a7\n422.562(a)(4).\n\n(ii) [Reserved]\n\n(2) Exception for qualifying hospital stay. MA organizations may elect to furnish, as part of their Medicare\ncovered benefits, coverage of posthospital SNF care as described in subparts C and D of this part, in\nthe absence of the prior qualifying hospital stay that would otherwise be required for coverage of\nthis care.",
+     "source_file": "ecfr_42cfr422_101_2026-11-16.pdf",
+     "rank": 0
+    },
+    {
+     "id": "ecfr_42cfr409_subpartD_2026-11-16::42 CFR 409.35(a)",
+     "source": "kb",
+     "citation": "42 CFR 409.35(a)",
+     "title": "Criteria for \u201cpractical matter\u201d",
+     "page_start": 6,
+     "page_end": 6,
+     "text": "[42 CFR 409.35(a)] Criteria for \u201cpractical matter\u201d\n(a) General considerations. In making a \u201cpractical matter\u201d determination, as required by \u00a7 409.31(b)(3),\nconsideration must be given to the patient's condition and to the availability and feasibility of using more\neconomical alternative facilities and services. However, in making that determination, the availability of\nMedicare payment for those services may not be a factor. For example, if a beneficiary can obtain daily\nphysical therapy services on an outpatient basis, the unavailability of Medicare payment for those\nalternative services due to the beneficiary's non-enrollment in Part B may not be a basis for finding that\nthe needed care can only be provided in a SNF.",
+     "source_file": "ecfr_42cfr409_subpartD_2026-11-16.pdf",
+     "rank": 0
+    },
+    {
+     "id": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604::CMS FAQ memo (Feb. 6, 2024), p. 6 part 2",
+     "source": "kb",
+     "citation": "CMS FAQ memo (Feb. 6, 2024), p. 6",
+     "title": "",
+     "page_start": 6,
+     "page_end": 6,
+     "text": "[CMS FAQ memo (Feb. 6, 2024), p. 6]\nfacility from an acute care hospital if it\u2019s ordered by their physician and the patient\nmeets the coverage criteria for admission into that facility?\n\nAnswer: No, if a patient is being discharged from an acute care hospital to a post-acute\ncare facility that would be covered under Traditional Medicare and the patient\u2019s attending\nphysician orders post-acute care in the specific type of facility (i.e., Skilled Nursing\nFacility (SNF), Long Term Care Hospital (LTCH)) and the patient meets all applicable\nMedicare coverage criteria for admission into that facility type, the MA organization\ncannot deny admission to that post-acute setting and/or redirect the care to a different\nsetting. In the context of post-acute care services furnished in a particular setting, MA\norganizations may only deny a request for Medicare covered post-acute care services if\nthe MA organization determines that the Traditional Medicare coverage criteria (e.g., for\nSNF care in \u00a7\u00a7 409.30-409.36) or internal coverage criteria when applicable and",
+     "source_file": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604.pdf",
+     "rank": 0
+    }
+   ]
+  },
+  {
+   "code": "reviewer_not_physician",
+   "description": "The notice does not identify the reviewer as a physician or other appropriate health care professional.",
+   "evidence": [
+    {
+     "quote": "This decision was made by: K. Reviewer-Nursewell, RN, Utilization Review Nurse (synthetic)",
+     "source": "letter:1"
+    }
+   ],
+   "rules": [
+    {
+     "id": "ecfr_42cfr422_subpartM_2026-11-16::42 CFR 422.566(d)",
+     "source": "kb",
+     "citation": "42 CFR 422.566(d)",
+     "title": "Organization determinations",
+     "page_start": 10,
+     "page_end": 11,
+     "text": "[42 CFR 422.566(d)] Organization determinations\n(d) Who must review organization determinations. If the MA organization expects to issue a partially or fully\nadverse medical necessity (or any substantively equivalent term used to describe the concept of medical\nnecessity) decision based on the initial review of the request, the organization determination must be\nreviewed by a physician or other appropriate health care professional with expertise in the field of\nmedicine or health care that is appropriate for the services at issue, including knowledge of Medicare\ncoverage criteria, before the MA organization issues the organization determination decision. The\nphysician or health care professional reviewing the request need not, in all cases, be of the same specialty\nor subspecialty as the treating physician or other health care provider. The physician or other health care\nprofessional must have a current and unrestricted license to practice within the scope of his or her\nprofession in a State, Territory, Commonwealth of the United States (that is, Puerto Rico), or the District of\nColumbia.\n\n[63 FR 35067, June 26, 1998, as amended at 65 FR 40329, June 29, 2000; 68 FR 50858, Aug. 22, 2003; 70 FR 4739, Jan. 28, 2005;\n75 FR 19812, Apr. 15, 2010; 75 FR 32859, June 10, 2010; 76 FR 21569, Apr. 15, 2011; 84 FR 15834, April 16, 2019; 88 FR 22334,\nApr. 12, 2023; 90 FR 15910, Apr. 15, 2025]",
+     "source_file": "ecfr_42cfr422_subpartM_2026-11-16.pdf",
+     "rank": 0
+    },
+    {
+     "id": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604::CMS FAQ memo (Feb. 6, 2024), p. 10 part 1",
+     "source": "kb",
+     "citation": "CMS FAQ memo (Feb. 6, 2024), p. 10",
+     "title": "",
+     "page_start": 10,
+     "page_end": 10,
+     "text": "[CMS FAQ memo (Feb. 6, 2024), p. 10]\n10\n\nMA organization approved the furnishing of a covered item or service through a prior\nauthorization or pre-service determination of coverage or payment, it may not deny\ncoverage later on the basis of lack of medical necessity and may not reopen such a\ndecision for any reason except for good cause (as provided at 42 CFR \u00a7 405.986) or if\nthere is reliable evidence of fraud or similar fault per the reopening provisions at \u00a7\n422.616. This means that if the MA organization pre-authorized the inpatient admission,\nit would be a violation of \u00a7 422.138(c) to later deny payment based on a determination\nthat the level of care was not medically necessary.\n\nWe have heard frequently that MA organizations utilize post-claim review audits and\nexaminations that routinely result in the denial of payment for the inpatient care that was\nprovided to the enrollee. Further, we have heard that MA organizations characterize\nthese reviews as \u201cpayment\u201d reviews and that these reviews are \u201cnot organization\ndeterminations\u201d or \u201clevel of care or medical necessity reviews.\u201d We disagree with those\ncharacterizations of decisions that are denials of coverage or otherwise a refusal to\nprovide or pay for services, in whole or in part, including the type or level of services,\nthat the enrollee believes should be furnished or arranged for by the MA organization.\nWe reiterate here that the refusal to provide or pay for services, in whole or in part,\nincluding the type or level of services (e.g., inpatient services versus outpatient services)\nis an organization determination by the MA plan under \u00a7 422.566(b)(3). Therefore, if the\nMA organization expects to issue a partially or fully adverse decision about whether the\nservices are or were medically necessary, that decision \u2013 meaning that organization\ndetermination - must be reviewed by a physician or other appropriate health care\nprofessional with expertise in the field of medicine or health care that is appropriate for",
+     "source_file": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604.pdf",
+     "rank": 0
+    }
+   ]
+  },
+  {
+   "code": "no_individualized_review",
+   "description": "The stated reason is generic and refers to nothing specific in this patient's records.",
+   "evidence": [
+    {
+     "quote": "The member does not meet criteria for skilled nursing facility care. The member's needs can be met at home with home health services.",
+     "source": "letter:1"
+    }
+   ],
+   "rules": [
+    {
+     "id": "ecfr_42cfr422_101_2026-11-16::42 CFR 422.101(c)",
+     "source": "kb",
+     "citation": "42 CFR 422.101(c)",
+     "title": "Requirements relating to basic benefits",
+     "page_start": 3,
+     "page_end": 3,
+     "text": "[42 CFR 422.101(c)] Requirements relating to basic benefits\n(c) Medical necessity determinations and special coverage provisions\u2014\n\n(1) Medical necessity determinations.\n\n(i) MA organizations must make medical necessity determinations based on all of the following:\n\n(A) Coverage and benefit criteria as specified at paragraphs (b) and (c) of this section and\nmay not deny coverage for basic benefits based on coverage criteria not specified in\nparagraph (b) or (c) of this section.\n\n(B) Whether the provision of items or services is reasonable and necessary under section\n1862(a)(1) of the Act.\n\n(C) The enrollee's medical history (for example, diagnoses, conditions, functional status),\nphysician recommendations, and clinical notes.\n\n(D) Where appropriate, involvement of the organization's medical director as required at \u00a7\n422.562(a)(4).\n\n(ii) [Reserved]\n\n(2) Exception for qualifying hospital stay. MA organizations may elect to furnish, as part of their Medicare\ncovered benefits, coverage of posthospital SNF care as described in subparts C and D of this part, in\nthe absence of the prior qualifying hospital stay that would otherwise be required for coverage of\nthis care.",
+     "source_file": "ecfr_42cfr422_101_2026-11-16.pdf",
+     "rank": 0
+    },
+    {
+     "id": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604::CMS FAQ memo (Feb. 6, 2024), p. 1 part 1",
+     "source": "kb",
+     "citation": "CMS FAQ memo (Feb. 6, 2024), p. 1",
+     "title": "",
+     "page_start": 1,
+     "page_end": 1,
+     "text": "[CMS FAQ memo (Feb. 6, 2024), p. 1]\nDEPARTMENT OF HEALTH & HUMAN SERVICES\nCenters for Medicare & Medicaid Services\n7500 Security Boulevard, Mail Stop C4-21-26\n\nBaltimore, Maryland 21244-1850\n\n1\n\nDATE: February 6, 2024\n\nTO:\nAll Medicare Advantage Organizations and Medicare-Medicaid Plans\n\nSUBJECT:\nFrequently Asked Questions related to Coverage Criteria and Utilization\nManagement Requirements in CMS Final Rule (CMS-4201-F)\n\nOn April 5, 2023, CMS issued the \u201cMedicare Program; Contract Year 2024 Policy and Technical\nChanges to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program,\nMedicare Cost Plan Program, and Programs of All-Inclusive Care for the Elderly\u201d final rule\nwhich included requirements and clarifications relating to Medicare Advantage (MA) coverage\ncriteria for basic benefits, use of prior authorization, and the annual review of utilization\nmanagement tools. The new regulatory provisions are applicable to coverage beginning January\n1, 2024. Since the issuance of this rule, CMS has received questions about the application of\nthese rules once they are effective. In this memo, we provide clarification about how we expect\nMA plans to comply with these new rules.\n\n1. Question: When are MA organizations able to use internal coverage criteria when\nmaking medical necessity determinations for basic Medicare benefits?\n\nAnswer: For Medicare basic benefits, MA organizations must make medical necessity\ndeterminations in accordance with all medical necessity determination requirements,\noutlined at \u00a7 422.101(c)1; based on the circumstances of each specific individual,\nincluding the patient\u2019s medical history, physician recommendations, and clinical notes;\nand in line with all fully established Traditional Medicare coverage criteria. This includes\nestablished criteria in applicable Medicare statutes, regulations, National Coverage\nDeterminations (NCDs) or Local Coverage Determinations (LCDs). When Medicare",
+     "source_file": "HPMS-Memo-FAQ-on-Coverage-Criteria-and-Utilization-Management-020604.pdf",
+     "rank": 0
+    }
+   ]
+  }
+ ],
+ "call": {
+  "step": "defects",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 890,
+  "output_tokens": 15,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 9.65e-05,
+  "latency_s": 1.105,
+  "stop_reason": "end_turn",
+  "request_id": "req_011ChWQXJ5btcHeMT3ndMcak"
+ }
+}

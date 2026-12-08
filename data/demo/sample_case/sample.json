@@ -1,0 +1,18 @@
+{
+ "source_case": "snf-051",
+ "run": "20261128-210948-pipeline",
+ "synthetic": true,
+ "seconds": 108.0,
+ "timings": {
+  "ingest_letter": 0.014,
+  "ingest_notes": 0.004,
+  "extract": 2.49,
+  "classify": 1.903,
+  "retrieve": 4.099,
+  "defects": 1.132,
+  "draft": 16.177,
+  "verify": 82.132
+ },
+ "cost_usd": 0.1717,
+ "note": "Synthetic sample for demo mode. Built by scripts/make_demo_case.py; do not edit by hand."
+}

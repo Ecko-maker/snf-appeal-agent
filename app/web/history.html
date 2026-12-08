@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appeal history</title>
+<script src="prefs.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-page="history">
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <nav class="sidenav" aria-label="Main">
+    <a class="brand" href="index.html">
+      <svg class="brand-logo" viewBox="0 0 30 30" aria-hidden="true"><rect class="logo-bg" width="30" height="30" rx="8"/><path class="logo-check" d="M9 15.5l4 4 8-9"/></svg>
+      <span class="brand-text"><span class="brand-name" data-product-name></span><span class="brand-sub">Verified appeal drafting</span></span>
+    </a>
+    <ul>
+      <li><a class="nav-link" href="index.html" data-page="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>Dashboard</a></li>
+      <li><a class="nav-link" href="new.html" data-page="new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New appeal</a></li>
+      <li><a class="nav-link" href="review.html" data-page="review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Case review</a></li>
+      <li><a class="nav-link" href="letter.html" data-page="letter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Letter</a></li>
+      <li><a class="nav-link" href="library.html" data-page="library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"/><path d="M9 12h6M9 16h6"/></svg>Reference library</a></li>
+      <li><a class="nav-link" href="history.html" data-page="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Appeal history</a></li>
+      <li><a class="nav-link" href="settings.html" data-page="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Settings</a></li>
+    </ul>
+    <div class="nav-user" id="nav-user"></div>
+    <p class="nav-foot">Drafts are AI-assisted and not legal advice. A person approves every letter before export.</p>
+  </nav>
+  <div class="content">
+    <header class="topbar">
+      <span class="synthetic" title="Every case in this tool is synthetic test data. Real patient data is refused.">SYNTHETIC DATA</span>
+      <span class="spacer"></span>
+      <span class="reviewer-chip" id="reviewer-chip"></span>
+    </header>
+    <main id="main" tabindex="-1">
+    <div class="page-head">
+      <div>
+        <h1>Appeal history</h1>
+        <p class="disclaimer">Cases whose approved letter was exported, from each case's audit log.</p>
+      </div>
+    </div>
+    <section class="card"><div id="content"><p class="loading">Loading…</p></div></section>
+    </main>
+  </div>
+</div>
+<script src="common.js"></script>
+<script src="history.js"></script>
+</body>
+</html>

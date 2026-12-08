@@ -1,0 +1,49 @@
+{
+  "case_id": "snf-004",
+  "category": "expedited_urgent",
+  "description": "74-year-old with acute left MCA stroke, right-sided weakness and dysphagia on NG tube feeds. SNF request denied as lower level of care. Patient is still in hospital; neurologist and hospitalist request a 72-hour expedited appeal.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "SUNNYBROOK FICTIONAL HEALTH PLAN\nMedicare Advantage HMO (Synthetic Test Plan)\nUtilization Management Department\n100 Example Parkway, Testville, ZZ 00000\nPhone: 1-800-555-0100 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 3, 2026\n\nMember name: Theodore Sampleman\nMember ID: ZZT-000-004\nPlan: Sunnybrook Fictional Health Plan Medicare Advantage HMO\nReference (claim) number: PA-2026-110204\nRequesting provider: Dr. Ada Placeholder, MD (Hospitalist), Riverbend Sample Medical Center\nRequested facility: Maplewood Example Rehab and Nursing (skilled nursing facility)\nDate request received: November 2, 2026\n\nService requested: Admission to a skilled nursing facility (SNF) for rehabilitation after stroke.\nDiagnosis: I63.512 Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery; R13.12 Dysphagia, oropharyngeal phase\n\nDECISION: DENIED\n\nReason for denial:\nThe member's condition has stabilized. The clinical information does not show that skilled services are required on a daily basis in an inpatient setting. The member's needs can be met at a lower level of care, such as home with home health services and outpatient therapy.\n\nThis decision was made by: J. Reviewer-Sample, MD, Medical Director (synthetic)\nCriteria used: Plan SNF level of care guideline UM-SNF-04 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 7, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Sunnybrook Fictional Health Plan, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-0199\nPhone (fast appeals only): 1-800-555-0100\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "RIVERBEND SAMPLE MEDICAL CENTER (synthetic)\nPatient: Theodore Sampleman    MRN: ZZ-MRN-0004    DOB: 07/07/1952 (synthetic)\nAttending: Dr. Ada Placeholder, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 10/28/2026 ===\nChief complaint: Sudden right-sided weakness and trouble speaking.\nHPI: 74-year-old man brought in 5 hours after symptom onset, outside the window for clot-dissolving medicine. MRI shows acute left middle cerebral artery territory infarct. CT angiogram: no large vessel occlusion; not a candidate for thrombectomy.\nPMH: Hypertension, hyperlipidemia, atrial fibrillation (not on anticoagulation before admission).\nSocial: Lives with wife (age 72, has COPD and uses oxygen) in a two-story home. Independent and driving before admission.\n\n=== NEUROLOGY CONSULT - 10/29/2026 ===\nNeurologist: Dr. Priya Madeup, MD\nExam: right arm strength 2/5, right leg 3/5, expressive aphasia, right facial droop. NIH Stroke Scale 11.\nPlan: Start apixaban on day 7 if repeat imaging shows no bleeding. Blood pressure goals per stroke protocol. Strongly recommend inpatient rehabilitation-level therapy.\n\n=== SPEECH-LANGUAGE PATHOLOGY EVALUATION - 10/29/2026 ===\nTherapist: Morgan Fakely, MS, CCC-SLP\nBedside swallow: coughing with thin liquids and puree. Video swallow study 10/30: silent aspiration with thin liquids.\nRecommendation: NPO except ice chips per SLP; nasogastric tube feeding; speech therapy 5 days/week for dysphagia and aphasia. High aspiration risk.\n\n=== PHYSICAL THERAPY EVALUATION - 10/30/2026 ===\nTherapist: Pat Example, PT, DPT\nBed mobility: maximum assist. Transfers: 2-person assist with gait belt. Sitting balance: poor, leans to right. Gait: unable.\nRecommendation: PT 5 days/week; patient cannot safely return home; wife unable to provide physical assistance.\n\n=== OCCUPATIONAL THERAPY EVALUATION - 10/30/2026 ===\nTherapist: Lee Sampleton, OTR/L\nDependent for dressing and toileting. Right arm neglect, needs cues. Recommendation: OT 5 days/week.\n\n=== PROGRESS NOTE (HOSPITALIST) - 10/31/2026 ===\nNasogastric tube feeding at goal rate. Tolerating. Repeat CT no hemorrhage. Discussed feeding tube (PEG) with family; family wants to wait 1 to 2 weeks to see if swallowing recovers. Aspiration precautions, head of bed elevated 30 degrees.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/02/2026 ===\nBy: Dr. Ada Placeholder, MD (Hospitalist)\nPatient requires daily skilled services that as a practical matter can only be provided in a skilled nursing facility: nasogastric tube feeding management and aspiration monitoring, speech therapy 5 days/week, PT 5 days/week and OT 5 days/week, blood pressure management and start of anticoagulation with bleeding monitoring. Inpatient rehabilitation facility declined admission because patient cannot yet tolerate 3 hours of therapy per day.\n\n=== PHYSICIAN NOTE - 11/03/2026 ===\nBy: Dr. Ada Placeholder, MD (Hospitalist)\nSNF denied by insurance today. Patient medically ready to leave acute care. He cannot go home: needs tube feeding management, 2-person transfers, and his wife cannot care for him. Each extra day in the acute hospital without a rehab program risks aspiration pneumonia, pressure injury and loss of recovery in the early post-stroke window. I am requesting an expedited appeal (72-hour review) because a standard 30-day timeline could seriously jeopardize his health and ability to regain maximum function.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": true,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Sunnybrook Fictional Health Plan Medicare Advantage HMO",
+      "member_name": "Theodore Sampleman",
+      "member_id": "ZZT-000-004",
+      "claim_number": "PA-2026-110204",
+      "request_date": "2026-11-02",
+      "decision_date": "2026-11-03",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-07",
+      "diagnosis_codes": [
+        "I63.512",
+        "R13.12"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Condition stabilized; no daily skilled need shown; lower level of care (home health, outpatient therapy) appropriate.",
+      "appeal_type": "pre_service"
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101",
+      "42 CFR 422.584"
+    ],
+    "must_use_evidence": [
+      "nasogastric tube feeding",
+      "silent aspiration with thin liquids",
+      "speech therapy 5 days/week",
+      "Transfers: 2-person assist with gait belt",
+      "Inpatient rehabilitation facility declined admission",
+      "I am requesting an expedited appeal (72-hour review)"
+    ],
+    "must_flag": []
+  }
+}

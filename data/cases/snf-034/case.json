@@ -1,0 +1,57 @@
+{
+  "case_id": "snf-034",
+  "category": "expedited_urgent",
+  "description": "66-year-old after laminectomy for a spinal epidural abscess with residual leg weakness, IV nafcillin every 4 hours, neurogenic bladder; physician requests an expedited appeal.",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "Noah (code review), Claude (edit)",
+      "change": "A49.01 (MSSA infection, unspecified site) replaced with B95.61 (MSSA as the cause of diseases classified elsewhere), since the site is coded (G06.1)."
+    }
+  ],
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "FAX TRANSMISSION\n\nDate: 11/25/2026\nTo: Case Management / Utilization Review\nFrom: Meadowlark Sample Care, Medical Management Department\nFrom fax: 1-800-555-0799    Phone: 1-800-555-0700\nPages (including cover): see page numbers\nRe: Prior authorization decision, reference MSC-PA-26-34034\n\nCONFIDENTIALITY NOTICE: This fax may contain protected health information. If you received it in error, notify the sender and destroy all copies. (Synthetic document.)\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.\n<<PAGEBREAK>>\nMEADOWLARK SAMPLE CARE\nMedicare Advantage HMO (Synthetic Test Plan)\nMedical Management Department\n700 Example Circle, Fakesburg, ZZ 00000\nPhone: 1-800-555-0700 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 25, 2026\nMember name: Ambrose Phonyfield\nMember ID: MSC-000-034\nPlan: Meadowlark Sample Care Medicare Advantage HMO\nReference (claim) number: MSC-PA-26-34034\nRequesting provider: Dr. Soren Imaginaire, MD (Hospitalist), Northgate Sample Medical Center\nRequested facility: Brookside Example Care and Rehabilitation (skilled nursing facility)\nDate request received: November 24, 2026\nService requested: Admission to a skilled nursing facility (SNF) after spine surgery for infection.\nDiagnosis: G06.1 Intraspinal abscess and granuloma; B95.61 Methicillin susceptible Staphylococcus aureus infection as the cause of diseases classified elsewhere\nProcedure during hospital stay: 63267 Laminectomy for excision or evacuation of intraspinal lesion other than neoplasm, extradural; lumbar (performed 11/17/2026)\n\nDECISION: DENIED\n\nReason for denial:\nThe member's antibiotics can be given by home infusion and his therapy needs can be met by home health or outpatient services.\n\nThis decision was made by: P. Reviewer-Pretend, MD, Medical Director (synthetic)\nCriteria used: Plan SNF admission guideline MSC-SNF-03 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 29, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Meadowlark Sample Care, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-0799\nPhone (fast appeals only): 1-800-555-0700\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "NORTHGATE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Ambrose Phonyfield    MRN: ZZ-MRN-0034    DOB: 09/30/1960 (synthetic)\nAttending: Dr. Soren Imaginaire, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/16/2026 ===\nHPI: 66-year-old man with fever, back pain and new leg weakness. MRI: L3-L4 epidural abscess with cord compression. Blood cultures: methicillin-sensitive Staphylococcus aureus.\nSocial: Lives alone in a second-floor apartment.\n\n=== OPERATIVE NOTE - 11/17/2026 ===\nLaminectomy L3-L4 and evacuation of epidural abscess.\n\n=== INFECTIOUS DISEASES CONSULT - 11/19/2026 ===\nIV nafcillin 2 g every 4 hours via PICC for 6 weeks, through 12/29/2026. Nafcillin every 4 hours is not practical by home infusion for this patient (lives alone). Weekly CBC and liver tests.\n\n=== PHYSICAL THERAPY EVALUATION - 11/20/2026 ===\nHip flexion 3/5 both legs, ankle dorsiflexion 2/5 left. Transfers: moderate assist. Gait: 10 feet with rolling walker and moderate assist. Recommendation: PT 5 days/week and OT 5 days/week.\n\n=== NURSING NOTE - 11/21/2026 ===\nNeurogenic bladder: post-void residual 480 mL; intermittent catheterization every 6 hours. Bowel program started.\n\n=== PHYSICIAN NOTE - 11/25/2026 ===\nBy: Dr. Soren Imaginaire, MD\nSNF denied today. He needs IV nafcillin every 4 hours, intermittent catheterization every 6 hours and daily therapy for leg weakness that is still recovering. I am requesting an expedited appeal because waiting for a standard decision could seriously jeopardize his neurologic recovery and his health.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": true,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Meadowlark Sample Care Medicare Advantage HMO",
+      "member_name": "Ambrose Phonyfield",
+      "member_id": "MSC-000-034",
+      "claim_number": "MSC-PA-26-34034",
+      "request_date": "2026-11-24",
+      "decision_date": "2026-11-25",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-29",
+      "diagnosis_codes": [
+        "G06.1",
+        "B95.61"
+      ],
+      "procedure_codes": [
+        "63267"
+      ],
+      "denial_reason": "Antibiotics by home infusion; therapy by home health or outpatient."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101",
+      "42 CFR 422.584"
+    ],
+    "must_use_evidence": [
+      "I am requesting an expedited appeal",
+      "IV nafcillin 2 g every 4 hours via PICC for 6 weeks",
+      "intermittent catheterization every 6 hours",
+      "PT 5 days/week and OT 5 days/week",
+      "ankle dorsiflexion 2/5 left"
+    ],
+    "must_flag": []
+  }
+}

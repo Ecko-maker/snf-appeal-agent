@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# Local vector DB (rebuildable from data/kb)
+chroma_db/
+
+# Safety net: never commit real PHI
+data/real/
+*.real.pdf
+
+# Editor/OS
+.vscode/
+.idea/
+Thumbs.db
+
+# Eval run outputs (rebuildable; spend history is in evals/cost_log.csv)
+evals/runs/
+
+# Review-screen / API case store (uploads, drafts, audit logs); synthetic only, rebuildable
+case_store/

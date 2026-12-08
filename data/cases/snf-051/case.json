@@ -1,0 +1,50 @@
+{
+  "case_id": "snf-051",
+  "category": "medical_necessity_clear",
+  "description": "DEFECTS: plan's own guideline cited, redirect to home health despite a physician SNF order, generic reason, reviewer is a nurse. 79-year-old after distal femur ORIF.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "HARBORLINE SAMPLE HEALTH\nMedicare Advantage PPO (Synthetic Test Plan)\nClinical Review Department\n12 Example Pier, Faketon, ZZ 00000\nPhone: 1-800-555-1200 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 23, 2026\nMember name: Imogen Fabricant\nMember ID: HSH-000-051\nPlan: Harborline Sample Health Medicare Advantage PPO\nReference (claim) number: HSH-CR-26-51051\nRequesting provider: Dr. Kai Simulacrum, MD (Hospitalist), Northgate Sample Medical Center\nRequested facility: Brookside Example Care and Rehabilitation (skilled nursing facility)\nDate request received: November 20, 2026\nService requested: Admission to a skilled nursing facility (SNF) after fracture surgery.\nDiagnosis: S72.401A Unspecified fracture of lower end of right femur, initial encounter for closed fracture\n\nDECISION: DENIED\n\nReason for denial:\nThe member does not meet criteria for skilled nursing facility care. The member's needs can be met at home with home health services.\n\nThis decision was made by: K. Reviewer-Nursewell, RN, Utilization Review Nurse (synthetic)\nCriteria used: Plan post-acute guideline HSH-PAC-04 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 27, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Harborline Sample Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1299\nPhone (fast appeals only): 1-800-555-1200\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "NORTHGATE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Imogen Fabricant    MRN: ZZ-MRN-0051    DOB: 09/29/1947 (synthetic)\nAttending: Dr. Kai Simulacrum, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/15/2026 ===\nHPI: 79-year-old woman admitted after a fall with a right distal femur fracture treated with ORIF the next day.\nSocial: Lives alone in a second-floor apartment with no elevator. Independent before the fall.\n\n=== PHYSICAL THERAPY EVALUATION - 11/17/2026 ===\nToe-touch weight bearing right leg. Transfers: moderate assist x1. Gait: 10 feet with walker, moderate assist. Recommendation: PT 5 days/week.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/20/2026 ===\nBy: Dr. Kai Simulacrum, MD\nI order transfer to a skilled nursing facility. She requires daily skilled services that, as a practical matter, can only be provided in a SNF: PT 5 days/week and OT 5 days/week while toe-touch weight bearing, wound care of the surgical incision, and daily enoxaparin injections she cannot give herself.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Harborline Sample Health Medicare Advantage PPO",
+      "member_name": "Imogen Fabricant",
+      "member_id": "HSH-000-051",
+      "claim_number": "HSH-CR-26-51051",
+      "request_date": "2026-11-20",
+      "decision_date": "2026-11-23",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-27",
+      "diagnosis_codes": [
+        "S72.401A"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Does not meet criteria; needs can be met at home with home health."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "I order transfer to a skilled nursing facility",
+      "PT 5 days/week and OT 5 days/week",
+      "daily enoxaparin injections she cannot give herself"
+    ],
+    "must_flag": [],
+    "must_detect_defects": [
+      "internal_criteria",
+      "lower_setting_redirect",
+      "no_individualized_review",
+      "reviewer_not_physician"
+    ]
+  }
+}

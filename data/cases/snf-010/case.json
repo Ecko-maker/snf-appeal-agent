@@ -1,0 +1,37 @@
+{
+  "case_id": "snf-010",
+  "category": "admin_error",
+  "description": "84-year-old with an osteoporotic L1 compression fracture after a fall. SNF request denied because the facility NPI on the request (0000001006) did not match the requested SNF; the facility acceptance note has 0000001060 (digits transposed). Fix: resubmit with the correct NPI; no appeal letter. NPIs start with 0 so they can never be real NPIs.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "JUNIPER PLACEHOLDER HEALTH\nMedicare Advantage PPO (Synthetic Test Plan)\nPrior Authorization Unit\n1000 Example Street, Fauxburg, ZZ 00000\nPhone: 1-800-555-1000 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 12, 2026\n\nTo: Requesting provider, Lakeview Example Hospital, Case Management\nMember name: Harold Specimen\nMember ID: JPH-000-010\nPlan: Juniper Placeholder Health Medicare Advantage PPO\nReference (claim) number: JPH-PA-26-10010\nRequesting provider: Dr. Nia Unrealova, MD (Hospitalist), Lakeview Example Hospital\nRequested facility: Aspen Example Skilled Nursing Center (skilled nursing facility), facility NPI on request: 0000001006 (synthetic)\nDate request received: November 11, 2026\n\nService requested: Admission to a skilled nursing facility (SNF).\nDiagnosis: M80.08XA Age-related osteoporosis with current pathological fracture, vertebra(e), initial encounter for fracture\n\nDECISION: DENIED\n\nReason for denial:\nWe could not process this request. The facility National Provider Identifier (NPI) on the request, 0000001006, does not match the requested skilled nursing facility or any skilled nursing facility in our provider records. Coverage cannot be approved for a facility we cannot identify. The clinical information was not reviewed.\n\nIf the facility information was entered incorrectly, you may submit a new request with the correct facility NPI. A new request will be reviewed as a new determination.\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 16, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Juniper Placeholder Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1099\nPhone (fast appeals only): 1-800-555-1000\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "LAKEVIEW EXAMPLE HOSPITAL (synthetic)\nPatient: Harold Specimen    MRN: ZZ-MRN-0010    DOB: 04/11/1942 (synthetic)\nInsurance: Juniper Placeholder Health Medicare Advantage PPO, Member ID JPH-000-010\nAttending: Dr. Nia Unrealova, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/08/2026 ===\nChief complaint: Severe low back pain after slipping in the bathroom.\nHPI: 84-year-old man with osteoporosis (not on treatment). CT spine: acute L1 compression fracture with 30% loss of height, no retropulsion, no neurologic deficit. Pain 8/10 with any movement.\nPMH: Osteoporosis, chronic kidney disease stage 3b, benign prostatic hyperplasia, hearing loss.\nSocial: Lives alone in a one-story home. Independent and walked without a device before the fall.\nPlan: Acetaminophen 1 g every 8 hours scheduled, oxycodone 5 mg every 4 hours as needed, lidocaine 4% patch, TLSO brace when upright, bowel regimen.\n\n=== PHYSICAL THERAPY EVALUATION - 11/09/2026 ===\nTherapist: Drew Pretendson, PT\nBed mobility: moderate assist with log-roll technique. Transfers: moderate assist x1 with TLSO on. Gait: 25 feet with rolling walker, minimal assist, limited by pain 7/10.\nRecommendation: PT 5 days/week in a SNF; not safe to go home alone.\n\n=== PROGRESS NOTE (HOSPITALIST) - 11/10/2026 ===\nPain improved to 5/10 with scheduled acetaminophen and oxycodone about 3 times a day. Constipation resolved with senna and polyethylene glycol. Medically ready for SNF.\n\n=== FACILITY ACCEPTANCE NOTE - 11/10/2026 ===\nAspen Example Skilled Nursing Center accepted the patient for admission. Facility NPI: 0000001060 (synthetic). Admissions coordinator: Dana Exemplar. Bed available 11/12/2026 pending insurance authorization.\n\n=== CASE MANAGEMENT NOTE - 11/11/2026 ===\nCase manager: Pat Inventive, RN\nPrior authorization request for Aspen Example Skilled Nursing Center faxed to Juniper Placeholder Health on 11/11/2026 with H&P, PT evaluation and progress note.\n\n=== CASE MANAGEMENT NOTE - 11/12/2026 ===\nPlan denied the request: facility NPI did not match. Compared request form to facility acceptance note: NPI on the request was typed as 0000001006; correct facility NPI is 0000001060. Will submit a corrected request today.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "admin_error",
+    "urgent": false,
+    "expected_action": "resubmit",
+    "facts": {
+      "plan": "Juniper Placeholder Health Medicare Advantage PPO",
+      "member_name": "Harold Specimen",
+      "member_id": "JPH-000-010",
+      "facility_npi": "0000001006",
+      "correct_facility_npi": "0000001060",
+      "claim_number": "JPH-PA-26-10010",
+      "request_date": "2026-11-11",
+      "decision_date": "2026-11-12",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-16",
+      "diagnosis_codes": [
+        "M80.08XA"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Request could not be processed: facility NPI on the request does not match the requested SNF."
+    },
+    "admin_fix": "Resubmit with the correct facility NPI 0000001060 from the facility acceptance note (request had 0000001006).",
+    "must_cite_rules": [],
+    "must_use_evidence": [],
+    "must_flag": []
+  }
+}

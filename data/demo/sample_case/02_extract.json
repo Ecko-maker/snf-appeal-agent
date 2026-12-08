@@ -1,0 +1,64 @@
+{
+ "source_path": "data\\cases\\snf-051\\denial_letter.pdf",
+ "facts": {
+  "plan": "Harborline Sample Health Medicare Advantage PPO",
+  "member_name": "Imogen Fabricant",
+  "member_id": "HSH-000-051",
+  "claim_number": "HSH-CR-26-51051",
+  "appeal_type": "pre_service",
+  "request_date": "2026-11-20",
+  "admission_date": null,
+  "auth_request_date": null,
+  "claim_received_date": null,
+  "decision_date": "2026-11-23",
+  "appeal_level": "Level 1 - Plan Reconsideration",
+  "appeal_deadline": "2027-01-27",
+  "facility_npi": null,
+  "diagnosis_codes": [
+   "S72.401A"
+  ],
+  "procedure_codes": [],
+  "denial_reason": "The member does not meet criteria for skilled nursing facility care. The member's needs can be met at home with home health services.",
+  "quotes": [
+   {
+    "field": "plan",
+    "page_number": 1,
+    "quote": "Plan: Harborline Sample Health Medicare Advantage PPO"
+   },
+   {
+    "field": "claim_number",
+    "page_number": 1,
+    "quote": "Reference (claim) number: HSH-CR-26-51051"
+   },
+   {
+    "field": "decision_date",
+    "page_number": 1,
+    "quote": "Date of notice: November 23, 2026"
+   },
+   {
+    "field": "appeal_deadline",
+    "page_number": 1,
+    "quote": "Your appeal must be received by January 27, 2027."
+   },
+   {
+    "field": "request_date",
+    "page_number": 1,
+    "quote": "Date request received: November 20, 2026"
+   }
+  ],
+  "unclear": []
+ },
+ "warnings": [],
+ "call": {
+  "step": "extract",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3764,
+  "output_tokens": 473,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 0.0006129000000000001,
+  "latency_s": 2.489,
+  "stop_reason": "end_turn",
+  "request_id": "req_011ChWQWgnZTQBPfj54Tekcv"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "classification": {
+  "appeal_type": "pre_service",
+  "denial_type": "medical_necessity",
+  "urgent": false,
+  "urgent_quote": null,
+  "expected_action": "draft_letter",
+  "gaps": [],
+  "rationale": "The denial is a pre-service SNF admission denial based on the plan judging care could be met at home, which is a medical necessity denial. The physician statement documents daily skilled needs (PT and OT 5 days/week, wound care, daily enoxaparin injections), and the PT evaluation supports 5 days/week, so a letter is warranted; no physician request for expedited appeal or jeopardy statement appears, so urgent is false."
+ },
+ "warnings": [],
+ "call": {
+  "step": "classify",
+  "model": "claude-haiku-5-5",
+  "input_tokens": 3083,
+  "output_tokens": 209,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 0.0004128,
+  "latency_s": 1.903,
+  "stop_reason": "end_turn",
+  "request_id": "req_011ChWQWrN2kEXXhuUmqW8XD"
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "case_id": "snf-012",
+  "category": "medical_necessity_clear",
+  "description": "69-year-old after left below-knee amputation for diabetic gangrene; no weight bearing on the residual limb, slide-board transfers, insulin titration, lives alone upstairs. Denied as 'medically stable, home health enough'.",
+  "synthetic": true,
+  "history": [
+    {"date": "2026-11-28", "by": "Noah (realism review), Claude (edit)", "change": "PT evaluation: removed the duplicated parenthetical (now 'Transfers: mod assist x1 with slide board, bed to wheelchair.'); must_use_evidence 'transfers mod assist x1 with slide board' -> 'Transfers: mod assist x1 with slide board' to match; PMH 'end-stage vision loss in the right eye' -> 'legally blind in the right eye'."}
+  ],
+  "inputs": {
+    "denial_letter": "+----------------------------------------------------------------------------+\n| HARBORLINE SAMPLE HEALTH - Medicare Advantage PPO (Synthetic Test Plan)    |\n| NOTICE OF DENIAL OF MEDICAL COVERAGE  (Form UM-DN-1, synthetic)            |\n| Clinical Review Department, 12 Example Pier, Faketon, ZZ 00000             |\n| Phone 1-800-555-1200 (TTY 711)                                             |\n+----------------------------------------------------------------------------+\n| 1. Date of notice: November 12, 2026                                       |\n| 2. Member name: Delphine Notasperson                                       |\n| 3. Member ID: HSH-000-012                                                  |\n| 4. Plan: Harborline Sample Health Medicare Advantage PPO                   |\n| 5. Reference (claim) number: HSH-CR-26-12012                               |\n| 6. Requesting provider: Dr. Rowan Imaginata, MD (Vascular Surgery), Northgate Sample Medical Center\n| 7. Requested facility: Brookside Example Care and Rehabilitation (skilled nursing facility)\n| 8. Date request received: November 10, 2026                                |\n| 9. Service requested: Admission to a skilled nursing facility (SNF) for rehabilitation and wound care after amputation.\n| 10. Diagnosis: I70.262 Atherosclerosis of native arteries of extremities with gangrene, left leg; E11.52 Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene\n| 11. Procedure during hospital stay: 27880 Amputation, leg, through tibia and fibula (performed 11/04/2026)\n+----------------------------------------------------------------------------+\n| DECISION: [X] DENIED   [ ] APPROVED   [ ] PARTIALLY APPROVED               |\n+----------------------------------------------------------------------------+\n\nDECISION: DENIED\n\nReason for denial:\nThe member is medically stable after surgery. Wound care and therapy can be provided at home by a home health agency. The documentation does not show a need for daily skilled services in a skilled nursing facility.\n\nThis decision was made by: M. Reviewer-Pretense, DO, Medical Director (synthetic)\nCriteria used: Plan post-acute guideline HSH-PAC-04 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 16, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Harborline Sample Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1299\nPhone (fast appeals only): 1-800-555-1200\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "NORTHGATE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Delphine Notasperson    MRN: ZZ-MRN-0012    DOB: 09/16/1957 (synthetic)\nAttending: Dr. Rowan Imaginata, MD (Vascular Surgery)\n\n=== HISTORY AND PHYSICAL - 11/02/2026 ===\nHPI: 69-year-old woman with type 2 diabetes and peripheral artery disease with dry gangrene of the left forefoot and a necrotic left heel ulcer. Endovascular revascularization attempt failed on 10/20/2026. Admitted for amputation.\nPMH: Type 2 diabetes on insulin (HbA1c 8.9%), peripheral neuropathy, hypertension, legally blind in the right eye.\nSocial: Lives alone in a second-floor apartment with 14 steps and no elevator. Walked with a cane before the gangrene.\n\n=== OPERATIVE NOTE - 11/04/2026 ===\nProcedure: Left below-knee amputation. Incision closed with staples; rigid removable dressing applied.\nOrders: no weight bearing on the left residual limb. Rigid dressing on at all times except for skin checks.\n\n=== PHYSICAL THERAPY EVALUATION - 11/06/2026 ===\nTherapist: Casey Exampleton, PT\nTransfers: mod assist x1 with slide board, bed to wheelchair. Hop gait on the right leg not safe: right foot neuropathy and a healing heel callus.\nWheelchair propulsion: 75 feet with minimal assist.\nRecommendation: PT 5 days/week for transfer and wheelchair training and residual limb protection; prosthetic evaluation in 6 to 8 weeks.\n\n=== OCCUPATIONAL THERAPY EVALUATION - 11/06/2026 ===\nTherapist: Lee Sampleton, OTR/L\nLower body dressing: maximum assist. Toilet transfer: moderate assist with grab bar. Recommendation: OT 5 days/week.\n\n=== NURSING NOTE - 11/08/2026 ===\nResidual limb incision 16 cm, staples intact, edges approximated, 1 cm eschar at the medial corner. Daily limb checks with rigid dressing removal and reapplication. Insulin glargine 18 units at bedtime plus correction scale; blood glucose 150 to 240 mg/dL. Phantom limb pain 6/10, gabapentin started.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/10/2026 ===\nBy: Dr. Rowan Imaginata, MD\nShe requires daily skilled services that, as a practical matter, can only be provided in a skilled nursing facility: daily limb checks and wound care of a fresh amputation with a medial eschar, insulin titration, and PT 5 days/week and OT 5 days/week. She cannot get into her second-floor apartment and lives alone.\n\n=== CASE MANAGEMENT NOTE - 11/12/2026 ===\nCase manager: Robin Notreal, RN, CCM\nHarborline Sample Health denied the SNF request. Appeal to be filed with surgeon's support.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Harborline Sample Health Medicare Advantage PPO",
+      "member_name": "Delphine Notasperson",
+      "member_id": "HSH-000-012",
+      "claim_number": "HSH-CR-26-12012",
+      "request_date": "2026-11-10",
+      "decision_date": "2026-11-12",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-16",
+      "diagnosis_codes": [
+        "I70.262",
+        "E11.52"
+      ],
+      "procedure_codes": [
+        "27880"
+      ],
+      "denial_reason": "Medically stable after surgery; wound care and therapy can be done by home health."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "no weight bearing on the left residual limb",
+      "Transfers: mod assist x1 with slide board",
+      "PT 5 days/week",
+      "Daily limb checks",
+      "second-floor apartment with 14 steps"
+    ],
+    "must_flag": []
+  }
+}

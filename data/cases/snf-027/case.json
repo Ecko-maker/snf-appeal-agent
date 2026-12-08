@@ -1,0 +1,56 @@
+{
+  "case_id": "snf-027",
+  "category": "medical_necessity_clear",
+  "description": "75-year-old with MRSA bacteremia from an infected dialysis graft, IV vancomycin dosed after each dialysis session for 4 weeks, deconditioning. Denied as 'outpatient dialysis center can give antibiotics'.",
+  "history": [
+    {
+      "date": "2026-11-28",
+      "by": "Noah (code review), Claude (edit)",
+      "change": "Added Z99.2 (dependence on renal dialysis) with N18.6; the notes document hemodialysis 3 days a week."
+    }
+  ],
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "SUNNYBROOK FICTIONAL HEALTH PLAN\nMedicare Advantage HMO (Synthetic Test Plan)\nUtilization Management Department\n100 Example Parkway, Testville, ZZ 00000\nPhone: 1-800-555-0100 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 25, 2026\nMember name: Prudence Phantasm\nMember ID: ZZT-000-027\nPlan: Sunnybrook Fictional Health Plan Medicare Advantage HMO\nReference (claim) number: PA-2026-112027\nRequesting provider: Dr. Ada Placeholder, MD (Hospitalist), Riverbend Sample Medical Center\nRequested facility: Maplewood Example Rehab and Nursing (skilled nursing facility)\nDate request received: November 23, 2026\nService requested: Admission to a skilled nursing facility (SNF) after hospitalization for bloodstream infection.\nDiagnosis: A41.02 Sepsis due to Methicillin resistant Staphylococcus aureus; T82.7XXA Infection and inflammatory reaction due to other cardiac and vascular devices, implants and grafts, initial encounter; N18.6 End stage renal disease; Z99.2 Dependence on renal dialysis\n\nDECISION: DENIED\n\nReason for denial:\nThe member's antibiotic can be given at the outpatient dialysis center after each treatment. The member does not need skilled nursing facility care.\n\nThis decision was made by: J. Reviewer-Sample, MD, Medical Director (synthetic)\nCriteria used: Plan SNF level of care guideline UM-SNF-04 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 29, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Sunnybrook Fictional Health Plan, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-0199\nPhone (fast appeals only): 1-800-555-0100\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "RIVERBEND SAMPLE MEDICAL CENTER (synthetic)\nPatient: Prudence Phantasm    MRN: ZZ-MRN-0027    DOB: 09/28/1951 (synthetic)\nAttending: Dr. Ada Placeholder, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/14/2026 ===\nHPI: 75-year-old woman on hemodialysis 3 days a week with fever and rigors during dialysis. Blood cultures: MRSA in 2 of 2 sets. Left arm dialysis graft red and tender.\nSocial: Lives alone in a senior apartment. Used a rollator; got rides to dialysis from a van service.\n\n=== PROGRESS NOTE (HOSPITALIST) - 11/18/2026 ===\nInfected graft excised on 11/16; temporary tunneled dialysis catheter placed in the right chest. Echocardiogram: no endocarditis. Plan: IV vancomycin dosed after each dialysis session for 4 weeks, with pre-dialysis vancomycin levels.\n\n=== PHYSICAL THERAPY EVALUATION - 11/19/2026 ===\nTransfers: moderate assist. Gait: 20 feet with rolling walker, moderate assist; orthostatic drop after dialysis (BP 128/70 to 94/58). Recommendation: PT 5 days/week, scheduled on non-dialysis days and after recovery on dialysis days.\n\n=== NURSING NOTE - 11/21/2026 ===\nLeft arm graft excision wound 6 cm, packed with saline gauze, daily packing changes. Tunneled catheter site clean. Not able to manage packing herself.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/23/2026 ===\nBy: Dr. Ada Placeholder, MD\nShe requires daily skilled care that, as a practical matter, can only be provided in a skilled nursing facility: daily packing changes of the graft excision wound, tunneled catheter care, coordination of IV vancomycin dosed after each dialysis session with levels, monitoring for post-dialysis hypotension, and PT 5 days/week. She lives alone and cannot do her own wound packing.\n\n=== CASE MANAGEMENT NOTE - 11/25/2026 ===\nSNF denied. Outpatient dialysis center confirms it does not do wound packing. Appeal planned.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Sunnybrook Fictional Health Plan Medicare Advantage HMO",
+      "member_name": "Prudence Phantasm",
+      "member_id": "ZZT-000-027",
+      "claim_number": "PA-2026-112027",
+      "request_date": "2026-11-23",
+      "decision_date": "2026-11-25",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-29",
+      "diagnosis_codes": [
+        "A41.02",
+        "T82.7XXA",
+        "N18.6",
+        "Z99.2"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Antibiotic can be given at outpatient dialysis; SNF not needed."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "daily packing changes",
+      "IV vancomycin dosed after each dialysis session for 4 weeks",
+      "PT 5 days/week",
+      "Outpatient dialysis center confirms it does not do wound packing",
+      "orthostatic drop after dialysis"
+    ],
+    "must_flag": []
+  }
+}

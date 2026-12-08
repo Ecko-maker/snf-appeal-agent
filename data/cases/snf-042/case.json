@@ -1,0 +1,36 @@
+{
+  "case_id": "snf-042",
+  "category": "admin_error",
+  "description": "Knee replacement patient; the plan received the SNF request without the required physician order and therapy evaluation. Notes show both exist and the fax went out without them. Fix: resubmit with the attachments.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "FAX TRANSMISSION\n\nDate: 12/01/2026\nTo: Northgate Sample Medical Center, Case Management\nFrom: Harborline Sample Health, Clinical Review Department\nFrom fax: 1-800-555-1299    Phone: 1-800-555-1200\nPages (including cover): see page numbers\nRe: Prior authorization decision, reference HSH-CR-26-42042\n\nCONFIDENTIALITY NOTICE: This fax may contain protected health information. If you received it in error, notify the sender and destroy all copies. (Synthetic document.)\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.\n<<PAGEBREAK>>\nHARBORLINE SAMPLE HEALTH\nMedicare Advantage PPO (Synthetic Test Plan)\nClinical Review Department\n12 Example Pier, Faketon, ZZ 00000\nPhone: 1-800-555-1200 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: December 1, 2026\nMember name: Reginald Spoofwell\nMember ID: HSH-000-042\nPlan: Harborline Sample Health Medicare Advantage PPO\nReference (claim) number: HSH-CR-26-42042\nRequesting provider: Dr. Kai Simulacrum, MD (Hospitalist), Northgate Sample Medical Center\nRequested facility: Brookside Example Care and Rehabilitation (skilled nursing facility)\nDate request received: November 30, 2026\nService requested: Admission to a skilled nursing facility (SNF).\nDiagnosis: Z96.651 Presence of right artificial knee joint; Z47.1 Aftercare following joint replacement surgery\n\nDECISION: DENIED\n\nReason for denial:\nRequired documents were not received with this request: a physician order for skilled nursing facility care and a current therapy evaluation. We cannot make a decision without them. The clinical merits were not reviewed.\n\nYou may submit a new request with the required documents. A new request will be reviewed as a new determination.\n\nThis decision was made by: M. Reviewer-Pretense, DO, Medical Director (synthetic)\nCriteria used: Plan request requirements HSH-ADM-03 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by February 4, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Harborline Sample Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1299\nPhone (fast appeals only): 1-800-555-1200\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "NORTHGATE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Reginald Spoofwell    MRN: ZZ-MRN-0042    DOB: 10/10/1945 (synthetic)\nAttending: Dr. Kai Simulacrum, MD (Hospitalist)\n\n=== OPERATIVE NOTE - 11/26/2026 ===\nPatient: 81-year-old man. Right total knee arthroplasty. Weight bearing as tolerated.\n\n=== PHYSICAL THERAPY EVALUATION - 11/27/2026 ===\nKnee flexion 55 degrees. Transfers: moderate assist. Gait: 20 feet with rolling walker, moderate assist. Recommendation: PT 5 days/week in a SNF.\n\n=== PHYSICIAN ORDER - 11/28/2026 ===\nOrder: Transfer to skilled nursing facility for daily skilled therapy and wound care. Signed by Dr. Kai Simulacrum, MD.\n\n=== CASE MANAGEMENT NOTE - 11/30/2026 ===\nSNF request faxed to Harborline Sample Health. Fax log shows 1 page sent (cover form only).\n\n=== CASE MANAGEMENT NOTE - 12/01/2026 ===\nPlan says documents missing. The physician order (11/28/2026) and PT evaluation (11/27/2026) are in the chart but were not attached to the fax. Resending with both today.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "admin_error",
+    "urgent": false,
+    "expected_action": "resubmit",
+    "facts": {
+      "plan": "Harborline Sample Health Medicare Advantage PPO",
+      "member_name": "Reginald Spoofwell",
+      "member_id": "HSH-000-042",
+      "claim_number": "HSH-CR-26-42042",
+      "request_date": "2026-11-30",
+      "decision_date": "2026-12-01",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-02-04",
+      "diagnosis_codes": [
+        "Z96.651",
+        "Z47.1"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Required physician order and therapy evaluation not received; not reviewed clinically."
+    },
+    "must_cite_rules": [],
+    "must_use_evidence": [],
+    "must_flag": [],
+    "admin_fix": "Resubmit with the physician order dated 11/28/2026 and the PT evaluation dated 11/27/2026 attached (the first fax had only the cover form)."
+  }
+}

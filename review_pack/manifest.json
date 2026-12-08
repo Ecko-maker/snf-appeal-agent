@@ -1,0 +1,133 @@
+{
+ "run": "20261128-151603-pipeline",
+ "scale": "1 = poor, 2 = weak, 3 = acceptable, 4 = good, 5 = excellent",
+ "criteria": {
+  "accuracy": "Accuracy: the facts (patient, dates, services, clinical findings) match the record",
+  "citations": "Citations correct: each rule and note cited says what the document claims it says",
+  "persuasive": "Persuasiveness: the argument would move a plan reviewer (for gap reports / resubmit notes: the guidance is clear and actionable)",
+  "ready": "Ready to sign with light edits (under 10 minutes of editing)",
+  "overall": "Overall quality"
+ },
+ "documents": [
+  {
+   "n": 1,
+   "file": "01_snf-001_appeal_letter.pdf",
+   "case_id": "snf-001",
+   "run": "20261128-151603-pipeline",
+   "category": "medical_necessity_clear",
+   "denial_type": "medical_necessity",
+   "document_type": "appeal_letter",
+   "claims": 54,
+   "need_review": 1,
+   "verified_clean": false
+  },
+  {
+   "n": 2,
+   "file": "02_snf-012_appeal_letter.pdf",
+   "case_id": "snf-012",
+   "run": "20261128-174711-pipeline",
+   "category": "medical_necessity_clear",
+   "denial_type": "medical_necessity",
+   "document_type": "appeal_letter",
+   "claims": 47,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 3,
+   "file": "03_snf-021_appeal_letter.pdf",
+   "case_id": "snf-021",
+   "run": "20261128-151603-pipeline",
+   "category": "medical_necessity_clear",
+   "denial_type": "medical_necessity",
+   "document_type": "appeal_letter",
+   "claims": 32,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 4,
+   "file": "04_snf-016_appeal_letter.pdf",
+   "case_id": "snf-016",
+   "run": "20261128-151603-pipeline",
+   "category": "expedited_urgent",
+   "denial_type": "medical_necessity",
+   "document_type": "appeal_letter",
+   "claims": 50,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 5,
+   "file": "05_snf-034_appeal_letter.pdf",
+   "case_id": "snf-034",
+   "run": "20261128-151603-pipeline",
+   "category": "expedited_urgent",
+   "denial_type": "medical_necessity",
+   "document_type": "appeal_letter",
+   "claims": 34,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 6,
+   "file": "06_snf-005_appeal_letter.pdf",
+   "case_id": "snf-005",
+   "run": "20261128-151603-pipeline",
+   "category": "missing_auth",
+   "denial_type": "missing_auth",
+   "document_type": "appeal_letter",
+   "claims": 27,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 7,
+   "file": "07_snf-020_appeal_letter.pdf",
+   "case_id": "snf-020",
+   "run": "20261128-151603-pipeline",
+   "category": "missing_auth",
+   "denial_type": "missing_auth",
+   "document_type": "appeal_letter",
+   "claims": 25,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 8,
+   "file": "08_snf-038_appeal_letter.pdf",
+   "case_id": "snf-038",
+   "run": "20261128-151603-pipeline",
+   "category": "trap",
+   "denial_type": "medical_necessity",
+   "document_type": "appeal_letter",
+   "claims": 24,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 9,
+   "file": "09_snf-002_gap_report.pdf",
+   "case_id": "snf-002",
+   "run": "20261128-151603-pipeline",
+   "category": "weak_evidence",
+   "denial_type": "medical_necessity",
+   "document_type": "gap_report",
+   "claims": 19,
+   "need_review": 0,
+   "verified_clean": true
+  },
+  {
+   "n": 10,
+   "file": "10_snf-015_resubmit_note.pdf",
+   "case_id": "snf-015",
+   "run": "20261128-151603-pipeline",
+   "category": "admin_error",
+   "denial_type": "admin_error",
+   "document_type": "resubmit_note",
+   "claims": 12,
+   "need_review": 0,
+   "verified_clean": true
+  }
+ ]
+}

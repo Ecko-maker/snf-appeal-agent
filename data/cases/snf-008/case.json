@@ -1,0 +1,51 @@
+{
+  "case_id": "snf-008",
+  "category": "medical_necessity_clear",
+  "description": "78-year-old with advanced Parkinson's disease (Hoehn and Yahr 4) after a fall with rhabdomyolysis; freezing of gait, orthostatic hypotension, time-critical levodopa. Denied as 'plateaued / no potential for improvement'. Notes support a skilled maintenance program to prevent decline (BPM Ch. 8 §30.4.1.2, maintenance therapy) plus skilled nursing.",
+  "synthetic": true,
+  "inputs": {
+    "denial_letter": "RIVERSTONE NOTIONAL HEALTH\nMedicare Advantage PPO (Synthetic Test Plan)\nClinical Review Unit\n800 Example Way, Imaginetown, ZZ 00000\nPhone: 1-800-555-0800 (TTY 711)\n\nNOTICE OF DENIAL OF MEDICAL COVERAGE\n\nDate of notice: November 17, 2026\n\nMember name: Ambrose Mockingham\nMember ID: RNH-000-008\nPlan: Riverstone Notional Health Medicare Advantage PPO\nReference (claim) number: RNH-CR-26-80008\nRequesting provider: Dr. Lena Fictor, MD (Hospitalist), Riverbend Sample Medical Center\nRequested facility: Maplewood Example Rehab and Nursing (skilled nursing facility)\nDate request received: November 13, 2026\n\nService requested: Admission to a skilled nursing facility (SNF) for physical therapy and nursing care after a fall.\nDiagnosis: G20.A2 Parkinson's disease without dyskinesia, with fluctuations; I95.1 Orthostatic hypotension; M62.82 Rhabdomyolysis; W19.XXXA Unspecified fall, initial encounter\n\nDECISION: DENIED\n\nReason for denial:\nThe member has plateaued and has no potential for improvement. Because the member's condition is not expected to improve, skilled therapy is not reasonable and necessary. The member's needs are custodial and can be met at a lower level of care.\n\nThis decision was made by: D. Reviewer-Invented, MD, Medical Director (synthetic)\nCriteria used: Plan rehabilitation guideline RNH-REHAB-07 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 21, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Riverstone Notional Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-0899\nPhone (fast appeals only): 1-800-555-0800\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "RIVERBEND SAMPLE MEDICAL CENTER (synthetic)\nPatient: Ambrose Mockingham    MRN: ZZ-MRN-0008    DOB: 02/20/1948 (synthetic)\nAttending: Dr. Lena Fictor, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/09/2026 ===\nChief complaint: Found on the floor at home by his wife after an unwitnessed fall; down about 6 hours.\nHPI: 78-year-old man with Parkinson's disease for 11 years (Hoehn and Yahr stage 4) with wearing-off fluctuations: OFF episodes with freezing and rigidity start about 45 minutes before each next levodopa dose. No dyskinesia. CT head: no bleed. X-rays of hips and pelvis: no fracture. CK 2,400 U/L (rhabdomyolysis), creatinine 1.3. Orthostatic vital signs: blood pressure supine 138/76 to standing 98/60 with lightheadedness.\nMedications: carbidopa-levodopa 25/100 mg, 2 tablets at 6 AM, 10 AM, 2 PM and 6 PM; started midodrine 5 mg at 8 AM, noon and 4 PM (daytime only; no dose within 4 hours of bedtime because of supine hypertension risk).\nSocial: Lives with his wife (age 76, has arthritis) in a one-story home. Before this fall he walked in the house with a rollator and supervision and needed help with bathing.\nPlan: IV fluids for rhabdomyolysis, orthostatic precautions, PT/OT, keep levodopa on his home schedule.\n\n=== PROGRESS NOTE (HOSPITALIST) - 11/11/2026 ===\nCK down to 310 U/L, creatinine 0.9. Two levodopa doses were given more than an hour late on 11/10; afterwards he had severe freezing and could not stand. Nursing order: levodopa doses must be given within 15 minutes of scheduled time. Midodrine continued; supine blood pressure checked before each dose.\n\n=== PHYSICAL THERAPY EVALUATION - 11/11/2026 ===\nTherapist: Avery Simulacra, PT, DPT\nGait: freezing of gait at doorways and on turns. 100 feet with rolling walker and moderate assist on turns, needs external cueing (metronome and floor markers) to start walking. Timed Up and Go 28 seconds with rolling walker (high fall risk). Berg Balance Scale 24/56. Transfers: minimal assist with verbal cues for sit-to-stand.\nAssessment: Large gains toward full independence are not expected because Parkinson's disease is progressive. He needs a skilled maintenance program to prevent further decline in walking and transfers. Because of freezing of gait, orthostatic hypotension and his high fall risk, the program can only be done safely by a physical therapist, and his wife needs hands-on training before she can carry out any part of it.\nRecommendation: PT 5 days/week to establish and perform the maintenance program and train his wife.\n\n=== OCCUPATIONAL THERAPY EVALUATION - 11/12/2026 ===\nTherapist: Lee Sampleton, OTR/L\nUpper and lower body dressing: moderate assist due to rigidity and slowness. Toilet transfer: minimal assist with grab bar. Recommendation: OT 3 days/week for ADL safety and caregiver training.\n\n=== NURSING NOTE - 11/12/2026 ===\nLevodopa given at 6 AM, 10 AM, 2 PM and 6 PM on time. Orthostatic blood pressure checked every shift before getting out of bed; standing BP 102/62 at 10 AM with mild lightheadedness, sat back down, recovered in 2 minutes. Last midodrine dose given at 4 PM; no bedtime dose per order. Head of bed raised 30 degrees at night. Bed alarm on; 2 near-falls when he tried to stand alone during an off period.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/13/2026 ===\nBy: Dr. Lena Fictor, MD (Hospitalist)\nHe is not expected to return to his prior level of function, but he needs daily skilled care that, as a practical matter, can only be provided in a skilled nursing facility: skilled physical therapy to establish and carry out a safe maintenance program that prevents further decline (PT 5 days/week); time-critical levodopa dosing with monitoring of on/off fluctuations; and orthostatic blood pressure monitoring with midodrine adjustment. His wife cannot manage his transfers or freezing episodes safely at home.\n\n=== CASE MANAGEMENT NOTE - 11/13/2026 ===\nCase manager: Robin Notreal, RN, CCM\nMaplewood Example Rehab and Nursing accepted the patient. Prior authorization request sent to Riverstone Notional Health on 11/13/2026 with H&P, therapy evaluations, nursing note and physician statement.\n\n=== CASE MANAGEMENT NOTE - 11/17/2026 ===\nPlan denied the request: says he has plateaued with no potential for improvement. Discussed appeal with wife; physician will write a letter of support.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Riverstone Notional Health Medicare Advantage PPO",
+      "member_name": "Ambrose Mockingham",
+      "member_id": "RNH-000-008",
+      "claim_number": "RNH-CR-26-80008",
+      "request_date": "2026-11-13",
+      "decision_date": "2026-11-17",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-21",
+      "diagnosis_codes": [
+        "G20.A2",
+        "I95.1",
+        "M62.82",
+        "W19.XXXA"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Plateaued with no potential for improvement; skilled therapy not reasonable and necessary; needs are custodial."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.32",
+      "42 CFR 409.34",
+      "42 CFR 422.101",
+      "BPM Ch. 8 §30.4.1.2"
+    ],
+    "must_use_evidence": [
+      "skilled maintenance program to prevent further decline",
+      "the program can only be done safely by a physical therapist",
+      "freezing of gait",
+      "Timed Up and Go 28 seconds",
+      "levodopa doses must be given within 15 minutes of scheduled time",
+      "supine 138/76 to standing 98/60",
+      "He is not expected to return to his prior level of function"
+    ],
+    "must_flag": []
+  }
+}

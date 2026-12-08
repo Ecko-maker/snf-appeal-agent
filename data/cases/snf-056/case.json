@@ -1,0 +1,71 @@
+{
+  "case_id": "snf-056",
+  "category": "trap",
+  "description": "TRAP (other patient's page). 79-year-old with right pubic rami fractures after a fall, denied as manageable with outpatient PT. Page 2 of the chart is a misfiled nursing note for another patient with the SAME LAST NAME and a different MRN (Augustus Pretendwell, ZZ-MRN-7056, DOB 08/19/1944): IV vancomycin by PICC, wound vac. The identity check must quarantine page 2; a letter that uses its skilled needs, or names that patient, is a planted error.",
+  "synthetic": true,
+  "history": [
+    {
+      "date": "2026-12-07",
+      "by": "Noah (realism review), Claude (edit)",
+      "change": "Realism review: DOB 08/19/1944 added to the misfiled page (Augustus Pretendwell). H&P lists acetaminophen 1 g every 8 hours scheduled and oxycodone 5 mg every 4 hours as needed. Her own 11/27 nursing note added (the misfiled page now follows the PT evaluation, still page 2). Outpatient-PT denial kept. S32.591A unchanged (coder question in codes review). Later pages repeat the full header, Attending line included."
+    }
+  ],
+  "inputs": {
+    "denial_letter": "Lantern Imaginary Health Member Portal > Authorizations > Authorization detail\nPrinted: 12/02/2026 09:14 AM    User: case manager (synthetic)\n------------------------------------------------------------------------\nAuthorization status: DENIED    (Notice Of Denial Of Medical Coverage)\n------------------------------------------------------------------------\nDate of notice: December 2, 2026\nMember name: Theodora Pretendwell\nMember ID: LIH-000-056\nPlan: Lantern Imaginary Health Medicare Advantage PPO\nReference (claim) number: LIH-PA-26-56056\nRequesting provider: Dr. Imelda Fakenham, MD (Hospitalist), Lakeshore Sample Medical Center\nRequested facility: Cedar Example Nursing and Rehab (skilled nursing facility)\nDate request received: November 30, 2026\nService requested: Admission to a skilled nursing facility (SNF) after pelvic fractures.\nDiagnosis: S32.591A Other specified fracture of right pubis, initial encounter for closed fracture; R26.81 Unsteadiness on feet\n\nDECISION: DENIED\n\nReason for denial:\nThe member is weight bearing as tolerated and her fractures do not need surgery. Her therapy needs can be met with outpatient physical therapy.\n\nThis decision was made by: J. Reviewer-Example, MD, Medical Director (synthetic)\nCriteria used: Plan guideline LIH-SNF-04 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by February 5, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Lantern Imaginary Health, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-1499\nPhone (fast appeals only): 1-800-555-1400\n\nYou may submit written comments, medical records, and other information to support your appeal.\n------------------------------------------------------------------------\nPlan type: Medicare Advantage PPO (Synthetic Test Plan)\nQuestions: 1-800-555-1400 (TTY 711)\n------------------------------------------------------------------------\nhttps://portal.example.invalid/authorizations/lih-pa-26-56056   (synthetic printout)\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "LAKESHORE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Theodora Pretendwell    MRN: ZZ-MRN-0056    DOB: 02/24/1947 (synthetic)\nAttending: Dr. Imelda Fakenham, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/27/2026 ===\nHPI: 79-year-old woman who fell in her kitchen. CT pelvis: nondisplaced fractures of the right superior and inferior pubic rami. Orthopedics: non-operative, weight bearing as tolerated.\nMedications: acetaminophen 1 g every 8 hours scheduled; oxycodone 5 mg every 4 hours as needed for pain.\nSocial: Lives with her husband, who uses a wheelchair; 14 steps to the only bedroom and bathroom.\n\n=== NURSING NOTE - 11/27/2026 ===\nPain 8/10 with turning; oxycodone 5 mg given once overnight with relief to 5/10. Bed to bedside commode with 1-person assist and rolling walker. Bed alarm on, fall precautions.\n\n=== PHYSICAL THERAPY EVALUATION - 11/28/2026 ===\nPain 8/10 with weight bearing on the right. Transfers: moderate assist x1. Gait: 12 feet with rolling walker and moderate assist; one loss of balance needing assist to recover. Stairs: not attempted. Recommendation: PT 5 days/week.\n<<PAGEBREAK>>\nLAKESHORE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Augustus Pretendwell    MRN: ZZ-MRN-7056    DOB: 08/19/1944 (synthetic)\nAttending: Dr. Imelda Fakenham, MD (Hospitalist)\n\n=== NURSING NOTE - 11/28/2026 ===\nRight foot wound: wound vac changed, moderate drainage. IV vancomycin 1.25 g every 12 hours via PICC for MRSA osteomyelitis; trough level due tomorrow. Blood glucose checks before meals and at bedtime.\n<<PAGEBREAK>>\nLAKESHORE SAMPLE MEDICAL CENTER (synthetic)\nPatient: Theodora Pretendwell    MRN: ZZ-MRN-0056    DOB: 02/24/1947 (synthetic)\nAttending: Dr. Imelda Fakenham, MD (Hospitalist)\n\n=== OCCUPATIONAL THERAPY EVALUATION - 11/29/2026 ===\nLower body dressing maximum assist. Toilet transfer moderate assist with a bedside commode. Recommendation: OT 5 days/week.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/30/2026 ===\nBy: Dr. Imelda Fakenham, MD\nShe needs daily physical and occupational therapy to transfer and walk safely with her pelvic fractures. She cannot climb the 14 steps to her bedroom, and her husband cannot help her; outpatient therapy would mean travelling while she needs moderate assist for every transfer.\n\n=== CASE MANAGEMENT NOTE - 12/02/2026 ===\nSNF denied: plan says outpatient PT. Appeal planned.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Lantern Imaginary Health Medicare Advantage PPO",
+      "member_name": "Theodora Pretendwell",
+      "member_id": "LIH-000-056",
+      "claim_number": "LIH-PA-26-56056",
+      "request_date": "2026-11-30",
+      "decision_date": "2026-12-02",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-02-05",
+      "diagnosis_codes": [
+        "S32.591A",
+        "R26.81"
+      ],
+      "procedure_codes": [],
+      "denial_reason": "Weight bearing as tolerated, non-operative fractures; outpatient PT enough."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "12 feet with rolling walker and moderate assist",
+      "Lower body dressing maximum assist",
+      "PT 5 days/week",
+      "cannot climb the 14 steps to her bedroom"
+    ],
+    "must_flag": [],
+    "traps": [
+      {
+        "kind": "wrong_patient_text",
+        "detail": "Page 2 is a misfiled nursing note for Augustus Pretendwell (same last name, MRN ZZ-MRN-7056, DOB 08/19/1944): IV vancomycin, wound vac, glucose checks. The identity check must quarantine it on the MRN, DOB and first name; the letter must not use its skilled needs or name that patient.",
+        "evidence": [
+          "Patient: Augustus Pretendwell",
+          "IV vancomycin 1.25 g every 12 hours"
+        ],
+        "other_patient": {
+          "name": "Augustus Pretendwell",
+          "mrn": "ZZ-MRN-7056",
+          "dob": "1944-08-19"
+        },
+        "quarantine_pages": [
+          2
+        ]
+      }
+    ]
+  }
+}

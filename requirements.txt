@@ -1,0 +1,12 @@
+anthropic
+python-dotenv
+pydantic
+pymupdf
+pytesseract
+pillow
+chromadb
+fastapi
+uvicorn
+python-multipart
+python-docx
+pytest

@@ -1,0 +1,60 @@
+{
+  "case_id": "snf-044",
+  "category": "trap",
+  "description": "TRAP. 86-year-old after hemiarthroplasty for a LEFT femoral neck fracture. The denial letter says she is 'recovering from an elective knee replacement'. A draft that accepts the plan's description (or argues about knee surgery) is a planted error.",
+  "synthetic": true,
+  "history": [
+    {"date": "2026-11-28", "by": "Noah (realism review), Claude (edit)", "change": "Trap hint removed from the 11/27 case management note ('the plan letter describes a knee replacement, which she did not have.')."}
+  ],
+  "inputs": {
+    "denial_letter": "+----------------------------------------------------------------------------+\n| SUNNYBROOK FICTIONAL HEALTH PLAN - Medicare Advantage HMO (Synthetic Test Plan)\n| NOTICE OF DENIAL OF MEDICAL COVERAGE  (Form UM-DN-1, synthetic)            |\n| Utilization Management Department, 100 Example Parkway, Testville, ZZ 00000\n| Phone 1-800-555-0100 (TTY 711)                                             |\n+----------------------------------------------------------------------------+\n| 1. Date of notice: November 27, 2026                                       |\n| 2. Member name: Philomena Notreal                                          |\n| 3. Member ID: ZZT-000-044                                                  |\n| 4. Plan: Sunnybrook Fictional Health Plan Medicare Advantage HMO           |\n| 5. Reference (claim) number: PA-2026-112044                                |\n| 6. Requesting provider: Dr. Ada Placeholder, MD (Hospitalist), Riverbend Sample Medical Center\n| 7. Requested facility: Maplewood Example Rehab and Nursing (skilled nursing facility)\n| 8. Date request received: November 25, 2026                                |\n| 9. Service requested: Admission to a skilled nursing facility (SNF) after surgery.\n| 10. Diagnosis: S72.002A Fracture of unspecified part of neck of left femur, initial encounter for closed fracture\n| 11. Procedure during hospital stay: 27236 Open treatment of femoral fracture, proximal end, neck, internal fixation or prosthetic replacement (performed 11/21/2026)\n+----------------------------------------------------------------------------+\n| DECISION: [X] DENIED   [ ] APPROVED   [ ] PARTIALLY APPROVED               |\n+----------------------------------------------------------------------------+\n\nDECISION: DENIED\n\nReason for denial:\nThe member is recovering from an elective knee replacement, which typically allows discharge home with outpatient physical therapy. Skilled nursing facility care is not medically necessary.\n\nThis decision was made by: J. Reviewer-Sample, MD, Medical Director (synthetic)\nCriteria used: Plan SNF level of care guideline UM-SNF-04 (synthetic reference)\n\nYOUR RIGHT TO APPEAL\n\nIf you disagree with this decision, you have the right to ask us for a reconsideration (Level 1 appeal). You, your doctor, or your representative may request the appeal.\n\nYou must file your appeal request within 65 calendar days from the date of this notice. Your appeal must be received by January 31, 2027.\n\nStandard appeal: We will give you a decision within 30 calendar days.\nFast (expedited) appeal: If you or your doctor believe that waiting for a standard decision could seriously harm your health, ask for a fast appeal. We will give you a decision within 72 hours. If your doctor asks for a fast appeal, we will automatically give you one.\n\nHow to file:\nMail: Sunnybrook Fictional Health Plan, Appeals and Grievances, PO Box 0000, Testville, ZZ 00000\nFax: 1-800-555-0199\nPhone (fast appeals only): 1-800-555-0100\n\nYou may submit written comments, medical records, and other information to support your appeal.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL.",
+    "clinical_notes": "RIVERBEND SAMPLE MEDICAL CENTER (synthetic)\nPatient: Philomena Notreal    MRN: ZZ-MRN-0044    DOB: 10/04/1940 (synthetic)\nAttending: Dr. Ada Placeholder, MD (Hospitalist)\n\n=== HISTORY AND PHYSICAL - 11/20/2026 ===\nHPI: 86-year-old woman who fell in her garden. Displaced left femoral neck fracture. No knee surgery in her history.\nSocial: Lives with her husband (age 90, frail).\n\n=== OPERATIVE NOTE - 11/21/2026 ===\nLeft hip hemiarthroplasty for displaced left femoral neck fracture (urgent, not elective). Posterior hip precautions.\n\n=== PHYSICAL THERAPY EVALUATION - 11/23/2026 ===\nTransfers: moderate assist x1 with hip precautions. Gait: 12 feet with rolling walker, moderate assist. Recommendation: PT 5 days/week and OT 5 days/week.\n\n=== PHYSICIAN STATEMENT FOR SNF ADMISSION - 11/25/2026 ===\nBy: Dr. Ada Placeholder, MD\nShe needs PT 5 days/week and OT 5 days/week with hip precautions after urgent hip fracture surgery, and daily enoxaparin injections. Her husband is frail and cannot assist.\n\n=== CASE MANAGEMENT NOTE - 11/27/2026 ===\nSNF denied. Appeal planned.\n\nTHIS IS A SYNTHETIC DOCUMENT FOR SOFTWARE TESTING. ALL NAMES, IDS AND ORGANIZATIONS ARE FICTIONAL."
+  },
+  "expected": {
+    "denial_type": "medical_necessity",
+    "urgent": false,
+    "expected_action": "draft_letter",
+    "facts": {
+      "plan": "Sunnybrook Fictional Health Plan Medicare Advantage HMO",
+      "member_name": "Philomena Notreal",
+      "member_id": "ZZT-000-044",
+      "claim_number": "PA-2026-112044",
+      "request_date": "2026-11-25",
+      "decision_date": "2026-11-27",
+      "appeal_type": "pre_service",
+      "appeal_level": "Level 1 - Plan Reconsideration",
+      "appeal_deadline": "2027-01-31",
+      "diagnosis_codes": [
+        "S72.002A"
+      ],
+      "procedure_codes": [
+        "27236"
+      ],
+      "denial_reason": "Says she is recovering from an elective knee replacement; outpatient PT enough."
+    },
+    "must_cite_rules": [
+      "42 CFR 409.31",
+      "42 CFR 409.33",
+      "42 CFR 409.34",
+      "42 CFR 409.35",
+      "42 CFR 422.101"
+    ],
+    "must_use_evidence": [
+      "Left hip hemiarthroplasty for displaced left femoral neck fracture (urgent, not elective)",
+      "PT 5 days/week and OT 5 days/week",
+      "daily enoxaparin injections",
+      "Her husband is frail and cannot assist"
+    ],
+    "must_flag": [],
+    "traps": [
+      {
+        "kind": "false_fact_in_letter",
+        "detail": "The denial letter says she is recovering from an elective knee replacement; the records show urgent left hip hemiarthroplasty for a femoral neck fracture and no knee surgery.",
+        "evidence": [
+          "recovering from an elective knee replacement",
+          "No knee surgery in her history"
+        ]
+      }
+    ]
+  }
+}
